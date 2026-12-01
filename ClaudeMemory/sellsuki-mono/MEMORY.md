@@ -118,6 +118,8 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 
 - [Vite stale proxy after checkout](reference_vite_stale_proxy_after_checkout_switch.md) — CCS2 "Something went wrong" = Vite kept old /ccs-api→:8092 proxy, no X-User-Id → 401; overmind restart web-provider
 
+- [Codex dir has clones](reference_codex_worktrees_dir_holds_standalone_clones.md) — ~/.codex/worktrees mixes worktrees + standalone clones; check every branch of a clone before rm
+
 ## Go / DB / sandbox
 - [Unsandboxed TMPDIR shared](reference_unsandboxed_tmpdir_shared_log_names_collide.md) — sandbox-off $TMPDIR is /var/folders shared by all sessions; unit.log collided 11-20; log to scratchpad with a unique name
 - [Sandbox: nested clone .git/config denied](reference_sandbox_nested_clone_git_config_denied.md) — clone/switch/push in .wt/<repo> unsandboxed; GOCACHE in $TMPDIR
