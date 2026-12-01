@@ -130,6 +130,8 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [Live eval gate](reference_live_llm_eval_must_gate_on_model_written_reply.md) — degrade templates pass language checks; gate on Decision reply; TryChat+MessageRef refused
 - [Go / DB / sandbox / test traps](index_go_db_sandbox.md) — sandbox, go cache, pgx/gorm, chat-core test DBs, console e2e ports, ssk-* components, merge traps
 
+- [Local seed-dev account](reference_local_seed_dev_account_nuntnet.md) — nuntnet@gmail.com / 28c87280…; nuntawit@ lacks CCS1 system roles; check via Keto roles namespace
+
 ## Sub-indexes — open when the topic comes up
 - [AI chat / KB](index_ai_chat.md) — KB eval, staging recipes, console, rag-core, Vault (incl. everything formerly listed here)
 - [Tests](index_tests.md) — slog, testify, Robot, axe, jsdom, DB-test -p 1, scenario harness, prompt A/B
