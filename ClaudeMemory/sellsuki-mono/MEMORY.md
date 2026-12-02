@@ -54,6 +54,10 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 
 - [Webhook event → worker 899](reference_oc2plus_webhook_new_event_needs_worker_899.md) — new OC2Plus webhook type also needs relay worker GitLab 899 (else quarantined); 530 has no event_type constraint
 
+- [mr-merge.sh misreads bot](reference_mr_merge_sh_misreads_bot_ready_lines.md) — "unclear" on free-worded Result lines; read it, then --accept-findings with the bot's verdict
+- [Prod RDS one-shot psql pod](reference_prod_rds_one_shot_psql_pod.md) — chat-core/KC DBs are RDS; postgres:16 pod, DSN from secret, no --rm -i
+- [KC prod readiness + 1 replica](project_knowledge_connector_prod_readiness_and_single_replica.md) — readiness 2–3.7s vs 1s probe → 502s; replica pinned 1; migration Job per tag
+
 ## Git / branches
 - [Submodule worktree inside session wt](reference_session_worktree_hook_put_submodule_worktree_inside.md) — Write hook blocks other worktrees; nest it under the session worktree
 - [Sparse docs worktree + reuse sibling merge](reference_sparse_docs_worktree_and_reuse_sibling_merge.md) — ledgers via --no-checkout + sparse docs/cards; reuse a pure wave+main merge
@@ -68,59 +72,10 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [First CI run of old specs](reference_first_ci_run_of_never_run_playwright_specs_finds_real_bugs_and_axe_baseline_drift.md) — real bugs + axe drift · never rebase pushed
 
 ## Projects / state
-- [BOLA email + wave 11-19](project_bola_invite_email_via_messaging_and_wave_2026_11_19.md) — email via messaging-backend as sellsuki.system:bola-service (BOLA-424); bugs 405-423 + 404/424/311 = one wave, one release
-- [PO pack not on main](project_po_workflow_pack_not_on_main_2026_11_02.md) — /po-team only on AI-49 · PO pack = monorepo MR !52 (open, not merged) · engineering half has no MR
-- [eval-skill pitfalls](reference_eval_skill_design_pitfalls_2026_10_12.md) — real tier-2 task, strip evidence from baselines, 429 kills agents
-- [nunt-mode profile](project_nunt_mode_agent_profile.md) — /my-mode, eval REVISE · round 3 (tier 2) incomplete, rerun after spend limit
-- [Tiers + Decision Inbox](project_workflow_tiers_and_inbox_2026_10_13.md) — AC tiers A/B/C + question queue
-- [Inbox ids collide](reference_inbox_py_ids_collide_across_branches.md) — inbox.py is max+1 per branch; pin the coordinator's id via load/save
-- [OC-4739 file-service backfill](project_oc4739_file_service_access_backfill.md) — staging 14,749 companies · AC8 left
-- [Oc2plus SaaS OC-4763](project_oc2plus_saas_plan_epic_oc4763_decisions_2026_10_16.md) — PO quota/billing decisions 10-16
-- [System testing direction](project_system_testing_direction_2026_10_11.md) — invariants suite, seed-scenario, ratchet
-- [Mahanakhon decisions](project_mahanakhon_proposal_vs_roadmap_decisions_2026_10_14.md) — CRM owns active/tier, per company
-- [Playbook/Goal/Lead/KB cards](project_playbook_goal_lead_kb_cards_2026_10_24.md) — AI-312..327 + PO verdicts
-- [Wave 1 state 10-25](project_wave1_playbook_goal_lead_kb_state_2026_10_25.md) — 8 cards pushed, no MR/verifier
-- [AI-318 depends on model](project_ai318_interest_gate_depends_on_the_model_2026_10_25.md) — gemini fails, gpt-4o-mini passes · D-038
-- [AI chat dev order 10-27](reference_ai_chat_dev_order_reconcile_2026_10_27.md) — 5 waves · both sprint cleanups applied…
-- [AI chat permission staging 10-27](project_ai_chat_staging_permission_state_2026_10_27.md) — Owner 3 generations · no usage/billing preset · switcher…
-- [Settings redesign v9](project_ai_chat_settings_redesign_v9_approved_2026_10_31.md) — v9 approved 10-31 · AI-357..360 cut · D-095 open · resume…
-- [chat-core not on prod](project_chat_core_not_deployed_to_production.md) — chat-core cards have no real prod step yet
-- [Unscheduled sweeps AI-351](project_chat_core_unscheduled_sweeps_ai351.md) — 9 chat-core sweeps had no CronJob · rolling-summary added…
-- [Messaging release path](reference_messaging_backend_release_path.md) — staging = manual job on main pipeline, prod = vX.Y.Z tag; staging tsh expires separately
-- [Messaging chat flip 10-27](reference_messaging_chat_module_staging_flip_2026_10_27.md) — off by !80 09:59, back on by !82 16:46 (deploy 275941)…
-
-- [Prod CCS = hotfix line](project_production_ccs_runs_hotfix_line_not_main.md) — OUTDATED 11-24: prod v1.8.0/v1.8.1 are cut from main · [Local tags go stale](reference_local_git_tags_go_stale_compare_remote_before_release.md) — diff vs ls-remote tag before a release
-- [SukiSpace subscribe branch-only](project_sukispace_subscribe_only_on_integration_branch_2026_11_20.md) — SG "Done" but code only on feature/sukispace-integration; no BOLA/AI plans
-- [CCS2 no mgmt-backend](project_ccs2_no_management_backend_cto_2026_11_26.md) — CTO 11-26: CCS2 pages call space-go provider routes only (SF-PFE-4)
-- [AI cost page no margin](project_provider_ai_cost_page_usd_only_no_margin_2026_11_20.md) — CCS2 /ai/usage USD only; revenue/FX missing (AI-461, AI-202)
-
-- [Workspace = store+BOLA+chat](project_workspace_is_multi_product_ccs2_support.md) — CCS2 needs CCS3's unified workspace view for provider-admin support; OC-4263 BOLA-only is outdated
-- [Prod: no ai.usage.recorded topic](project_prod_missing_ai_usage_topic_qms_never_debited.md) — 11-27: publish fails before QMS debit, 285 records stuck in spool; knowledge-connector readiness flaps
-- [Dashboard+usage need pipeline prod](project_ai_chat_dashboard_and_usage_need_data_pipeline_prod.md) — dashboard-api not on prod + deny-all; URL alone = 403 (AI-498)
-
-- [AI chat GCP project](reference_ai_chat_google_cloud_project_drive_oauth.md) — ai-chatsystem-510115 via authuser=1; prod Picker key must be a production-scoped GitLab var; consent screen Testing
-
-- [Release = tag content](reference_release_check_by_tag_content_not_ancestry.md) — prod tags hold cherry-picks; diff tag vs main per file, not merge-base
-- [Prod verify via chrome-devtools](reference_prod_verify_via_chrome_devtools_test_chat.md) — nunt signs in; fetch chat-core from page; Test_Chat-only writes; prod limits
+- [Projects / state](index_projects_state.md) — open for in-flight project facts (BOLA wave, PO pack, AI chat prod state, Meta app, CCS prod line, …)
 
 ## Jira
-- [Sprint ids + agile ops](reference_jira_sprint_ids_not_contiguous.md) — ids global across boards; f9f106ba connector `manageJiraSprint`/`listJiraBoardSprints` replaces the browser; AI S25–27 = 3307–3309
-- [Sweep via files](reference_jira_board_sweep_via_saved_results.md) · [BOLA](reference_bola_jira_project.md) · [OC2Plus](reference_oc2plus_jira_project.md) · [Patona](reference_pat_jira_project.md) · [Sprint ids](reference_jira_sprint_ids_not_contiguous.md) · [PAT sprints](reference_pat_board_sprints.md) · [PAT epics](project_pat_epic_links_unwired.md) · [Crosses sessions](reference_jira_mcp_crosses_responses_between_sessions.md) · [Quirks](reference_jira_mcp_search_quirks.md) · [ADF Thai](reference_jira_editissue_adf_breakage.md) · [No fallback](reference_no_local_jira_fallback.md) · [403 writes](reference_jira_mcp_writes_403_midsession.md) · [BOLA no In Review](reference_bola_jira_has_no_in_review_status_and_auto_mode_denies_merge.md)
-
-- [Thai Jira edits drift](reference_jira_bulk_thai_edits_drift_use_ascii_escaped_json.md) — re-typed text changes words; paste ASCII-escaped JSON, diff Jira vs file after
-- [editJiraIssue fields rejected](reference_jira_mcp_editissue_fields_rejected_as_string.md) — schema-less tool rejects `fields`; the d4aa0ce4 connector's editJiraIssue works for descriptions
-- [Meta app prod state 11-14](project_meta_app_sellsuki_a_prod_state_2026_11_14.md) — feed now Subscribed (seen 11-23, Page object), webhook v27 vs Graph v25, login config 3 perms, all Standard access
-
-- [Docker reset → rebuild infra](reference_docker_reset_rebuild_local_infra.md) — images+named volumes gone, data/ survives; postgis apt archive, minio withdrawn→chainguard, rag-core volume, file-service ff
-- [Duplicate local chat-core + Procfile reload](reference_local_duplicate_overmind_chat_core_and_procfile_reload.md) — stray .overmind-chat-core.sock eats the queue; restart never rereads Procfile → ai-mvp-restart.sh
-- [overmind start -D ≠ one process](reference_overmind_start_d_does_not_start_one_process_use_restart.md) — after stop, only `overmind restart <name> -s <sock>` brings it back; rule file is wrong here
-
-- [Console CSS: lint vs ratchet](reference_console_new_css_lint_vs_reset_ratchet.md) — new CSS can use neither --ssk-spacing-N nor --spacing-*; Tailwind layout; no info alert, strings ≤120
-- [KB review POW via rehearsal](reference_console_kb_review_unavailable_in_mock_use_rehearsal.md) — review port UNAVAILABLE in mock; ?kb-range-review-rehearsal on e2e dev server
-
-- [Vite stale proxy after checkout](reference_vite_stale_proxy_after_checkout_switch.md) — CCS2 "Something went wrong" = Vite kept old /ccs-api→:8092 proxy, no X-User-Id → 401; overmind restart web-provider
-
-- [Codex dir has clones](reference_codex_worktrees_dir_holds_standalone_clones.md) — ~/.codex/worktrees mixes worktrees + standalone clones; check every branch of a clone before rm
+- [Jira](index_jira.md) — sprint ids, board quirks, MCP write/search traps, Thai edit drift
 
 ## Go / DB / sandbox
 - [Unsandboxed TMPDIR shared](reference_unsandboxed_tmpdir_shared_log_names_collide.md) — sandbox-off $TMPDIR is /var/folders shared by all sessions; unit.log collided 11-20; log to scratchpad with a unique name
