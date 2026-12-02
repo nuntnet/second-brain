@@ -1,9 +1,11 @@
 ---
 name: feedback_gemini_25_flash_is_the_kb_answer_model
-description: "PO decision 2026-10-07: model-selection phase is CLOSED — google/gemini-2.5-flash is the only answer model for the KB/whole-document path from now on; claude-sonnet-4-5 is too expensive for production and for experiments; optimise code/prompt/retrieval with gemini until 100/100 on the frozen set"
+description: "SUPERSEDED 2026-12-02 (OpenRouter retired gemini-2.5-flash; prod on gpt-4o-mini, successor not chosen). Was: PO decision 2026-10-07: model-selection phase is CLOSED — google/gemini-2.5-flash is the only answer model for the KB/whole-document path from now on; claude-sonnet-4-5 is too expensive for production and for experiments; optimise code/prompt/retrieval with gemini until 100/100 on the frozen set"
 metadata:
   type: feedback
 ---
+
+**🔴 2026-12-02: OpenRouter retired `google/gemini-2.5-flash`** (0 endpoints, 404 → kit `provider_unavailable`, breaker open, every prod reply degraded). All 7 prod workspaces moved to gpt-4o-mini by hand; chat-core DefaultModel fix on `fix/AI-49-default-model-gpt-4o-mini`. A Gemini successor is a PO decision not yet made. Record: monorepo `docs/cards/evidence/incident-2026-12-02/README.md`. Before trusting any model id, check `openrouter.ai/api/v1/models/<slug>/endpoints` is non-empty.
 
 **Decision (user, 2026-10-07 15:40):** "หลังจากนี้เรา gemini-2.5-flash เท่านั้น ปิด phase เรื่องการเลือก model" — whole-document run
 on the frozen 100 (gpt-4o judge): sonnet 92 ($3.74/100), gemini-2.5-flash 88 ($0.21/100, p50 1.5 s), glm-4.6 81, gpt-4.1-mini 81.
