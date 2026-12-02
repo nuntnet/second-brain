@@ -52,6 +52,8 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [Backticks in "..." execute](reference_backticks_in_double_quoted_python_c_execute.md) — markdown in python -c "…" ran a migration; text goes in a file
 - [Inbox ids collide](reference_decision_inbox_ids_collide_across_branches.md) — inbox.py = max+1 of THIS branch; sweep all branches first
 
+- [Webhook event → worker 899](reference_oc2plus_webhook_new_event_needs_worker_899.md) — new OC2Plus webhook type also needs relay worker GitLab 899 (else quarantined); 530 has no event_type constraint
+
 ## Git / branches
 - [Submodule worktree inside session wt](reference_session_worktree_hook_put_submodule_worktree_inside.md) — Write hook blocks other worktrees; nest it under the session worktree
 - [Sparse docs worktree + reuse sibling merge](reference_sparse_docs_worktree_and_reuse_sibling_merge.md) — ledgers via --no-checkout + sparse docs/cards; reuse a pure wave+main merge
