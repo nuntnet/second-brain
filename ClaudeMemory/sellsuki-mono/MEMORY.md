@@ -59,6 +59,9 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [Prod RDS one-shot psql pod](reference_prod_rds_one_shot_psql_pod.md) — chat-core/KC DBs are RDS; postgres:16 pod, DSN from secret, no --rm -i
 - [KC prod readiness + 1 replica](project_knowledge_connector_prod_readiness_and_single_replica.md) — readiness 2–3.7s vs 1s probe → 502s; replica pinned 1; migration Job per tag
 
+- [DS tokens built at runtime](reference_ds_tokens_built_at_runtime_probe_provider_not_dist.md) — --ssk-spacing-<step> lives on ssk-theme-provider :host; dist grep finds 0; probe getComputedStyle
+- [Console shots via e2e mock](reference_console_screenshots_via_e2e_mock_harness.md) — no login needed; own E2E_PORT, unsandboxed, before = detach origin/main
+
 ## Git / branches
 - [Submodule worktree inside session wt](reference_session_worktree_hook_put_submodule_worktree_inside.md) — Write hook blocks other worktrees; nest it under the session worktree
 - [Sparse docs worktree + reuse sibling merge](reference_sparse_docs_worktree_and_reuse_sibling_merge.md) — ledgers via --no-checkout + sparse docs/cards; reuse a pure wave+main merge
