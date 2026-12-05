@@ -60,6 +60,8 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [KC prod readiness + 1 replica](project_knowledge_connector_prod_readiness_and_single_replica.md) — readiness 2–3.7s vs 1s probe → 502s; replica pinned 1; migration Job per tag
 
 - [DS tokens built at runtime](reference_ds_tokens_built_at_runtime_probe_provider_not_dist.md) — --ssk-spacing-<step> lives on ssk-theme-provider :host; dist grep finds 0; probe getComputedStyle
+- [Playground ≠ live chat](reference_kb_playground_is_not_an_oracle_for_live_chat.md) — KBPreview skips the escalate gates, different retrieval; read decision_traces score instead
+- [PDF worker outside workspace](reference_pdf_extraction_worker_is_outside_workspace.md) — rag_knowledge_base_data_pipline (pdf_layout.py); .codex-worktrees data-pipeline is a different repo
 - [Console shots via e2e mock](reference_console_screenshots_via_e2e_mock_harness.md) — no login needed; own E2E_PORT, unsandboxed, before = detach origin/main
 
 ## Git / branches
