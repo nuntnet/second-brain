@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: reference
   originSessionId: d03f00ab-d411-4c58-93fb-75b6f92a6341
-  modified: 2026-12-05T14:28:44.893Z
+  modified: 2026-12-05T15:12:59.181Z
 ---
 
 The KB playground (`POST /v1/workspaces/{ws}/kb/playground`) cannot stand in for a live chat turn. Found while triaging AI-537 on 2026-12-05, at origin/main.
@@ -18,6 +18,12 @@ What differs:
   - Live: `mode=auto`, top_k 10, query = up to 5 customer bubbles joined, plus 20 history turns, 3 s timeout.
   - Playground: `mode=rag`, top_k 15, the question alone, no history.
 - **Escalate.** The playground maps an escalate decision to `status=unavailable` and never shows a handoff.
+
+**`mode=auto` flips to wiki search at ≤40 documents.** rag-core `_select_mode` (`hybrid_retrieval.py:600`) picks `wiki` when the workspace has 1–40 wiki pages (one per document), else `rag`.
+- Wiki search returns whole pages, scored by query-term overlap, and `_fit_hits` keeps only 8,000 UTF-8 bytes in total. Brochure-size pages never fit.
+- Tell-tale in `decision_traces.kb_chunks`: scores are plain fractions (12/17, 6/7), the chunk id is a bare document id, and there is usually one hit.
+- Test_Chat flipped on 2026-12-03 22:3x when the AI-530 dedupe removed 38 documents. The playground (`mode=rag`) did not change.
+- gpt-4o-mini is `BudgetTierSmall`, so its RAG layer is 450 tokens (`context_assembler/budget.go:90`). One whole page is dropped as `layer_budget`.
 
 Either gate makes chat-core send the canned "ยังไม่มีข้อมูลนี้ในระบบ" message (`handover.go:160`) and flip the room to human mode.
 
