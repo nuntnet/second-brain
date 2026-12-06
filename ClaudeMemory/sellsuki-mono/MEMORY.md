@@ -92,6 +92,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [ai-agent persona budget](reference_ai_agent_persona_layer_budget_drops_document_checks.md) — head text silently drops completeness check/checklist on gemini docs; diff main vs branch with a real persona
 - [Live eval gate](reference_live_llm_eval_must_gate_on_model_written_reply.md) — degrade templates pass language checks; gate on Decision reply; TryChat+MessageRef refused
 - [Local AI stack: no rag-core chunks](reference_local_ai_stack_cannot_return_rag_core_chunks.md) — Procfile.ai-mvp = API only, fake vector store; chunk ACs = tier B staging; KB entry is the local lever
+- [AC invariants: scope + random search](feedback_ac_invariant_wording_random_search_before_verifier.md) — 'exactly/every/never' rows about a limit rule failed 2 verifiers (AI-537); seeded property test first; verifier briefs: no process env
 - [Ladder on a frozen tree](feedback_do_not_edit_a_tree_while_a_test_ladder_compiles_it.md) — editing mid-run = false [build failed], mixed commits
 - [Go / DB / sandbox / test traps](index_go_db_sandbox.md) — sandbox, go cache, pgx/gorm, chat-core test DBs, console e2e ports, ssk-* components, merge traps
 
