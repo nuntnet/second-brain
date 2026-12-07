@@ -94,6 +94,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [rag-core: no blanket ruff format](reference_rag_core_ruff_format_touches_unrelated_files.md) — `ruff format src tests` rewrites ~34 unrelated files; CI only lints; format own files by path
 - [rag-core branch fixtures](reference_capture_rag_core_branch_fixtures_via_git_archive.md) — git archive + rag-core .venv, drive real ASGI routes; Write hook = stay inside session worktree
 - [ai-agent persona budget](reference_ai_agent_persona_layer_budget_drops_document_checks.md) — head text silently drops completeness check/checklist on gemini docs; diff main vs branch with a real persona
+- [Shown instruction = followed](reference_prompt_instruction_shown_is_followed_gate_in_code.md) — ai-agent prompt rule: gate the turn in code, measure guard lines too; English rule leaked Chinese ~1%
 - [Live eval gate](reference_live_llm_eval_must_gate_on_model_written_reply.md) — degrade templates pass language checks; gate on Decision reply; TryChat+MessageRef refused
 - [Local AI stack: no rag-core chunks](reference_local_ai_stack_cannot_return_rag_core_chunks.md) — Procfile.ai-mvp = API only, fake vector store; chunk ACs = tier B staging; KB entry is the local lever
 - [AC invariants: scope + random search](feedback_ac_invariant_wording_random_search_before_verifier.md) — 'exactly/every/never' rows about a limit rule failed 2 verifiers (AI-537); seeded property test first; verifier briefs: no process env
