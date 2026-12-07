@@ -61,6 +61,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 
 - [DS tokens built at runtime](reference_ds_tokens_built_at_runtime_probe_provider_not_dist.md) — --ssk-spacing-<step> lives on ssk-theme-provider :host; dist grep finds 0; probe getComputedStyle
 - [Playground ≠ live chat](reference_kb_playground_is_not_an_oracle_for_live_chat.md) — KBPreview skips the escalate gates, different retrieval; read decision_traces score instead
+- [Pipeline venv imports main checkout](reference_data_pipeline_venv_imports_main_checkout_not_worktree.md) — ad-hoc python in a data-pipeline worktree needs PYTHONPATH=src; print __file__
 - [PDF worker outside workspace](reference_pdf_extraction_worker_is_outside_workspace.md) — rag_knowledge_base_data_pipline (pdf_layout.py); .codex-worktrees data-pipeline is a different repo
 - [Console shots via e2e mock](reference_console_screenshots_via_e2e_mock_harness.md) — no login needed; own E2E_PORT, unsandboxed, before = detach origin/main
 
@@ -68,7 +69,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [Submodule worktree inside session wt](reference_session_worktree_hook_put_submodule_worktree_inside.md) — Write hook blocks other worktrees; nest it under the session worktree
 - [Sparse docs worktree + reuse sibling merge](reference_sparse_docs_worktree_and_reuse_sibling_merge.md) — ledgers via --no-checkout + sparse docs/cards; reuse a pure wave+main merge
 - [Stacked promotion wave](reference_stacked_promotion_wave_develop_to_main.md) — chain-merge in scratch worktree, user runs merge script
-- [Commit only my lines of a shared dirty file](reference_commit_only_my_lines_of_a_shared_dirty_file_via_update_index.md) — INBOX.md carries other sessions' rows; hash-object + update-index --cacheinfo, commit with no pathspec
+- [Commit only my lines of a shared dirty file](reference_commit_only_my_lines_of_a_shared_dirty_file_via_update_index.md) — INBOX.md carries other sessions' rows; hash-object + update-index --cacheinfo; if the shared index has others' staged files, commit via a temp GIT_INDEX_FILE + commit-tree
 - [Auto mode blocks MR create](reference_auto_mode_blocks_glab_mr_create.md) — prepare JSON + create-mrs.sh · project ids inside
 - [OC2Plus develop↔main diverged](reference_oc2plus_backoffice_develop_main_diverged_2026_10_11.md) — OC-4736 one-time reunion
 - [rps/mgmt-backend lines](reference_rps_and_management_backend_develop_main_diverged.md) — rps not diverged, mgmt-backend is
