@@ -5,12 +5,12 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 300c6962-12fa-4740-9aa3-3eb3ab997d45
-  modified: 2026-11-13T03:25:12.188Z
+  modified: 2026-12-08T14:46:21.733Z
 ---
 
 On 2026-11-10, after I reported that I would "prepare the MR for BOLA-383" (one card of the PAT Phase 5 set, epic BOLA-382), nunt wrote: "ไม่เปิด mr ทีละ card ให้เปิดทีละ wave หรือ batch".
 
-**Why:** not stated in that message. The existing wave exception in `.claude/rules/shipping.md` §2 (AI chat MVP, 2026-10-30) gives the reasons nunt used before: each MR pipeline costs about an hour, runners fail often, and one bot review per card is paid many times. That those reasons apply here too is my reading, not nunt's words.
+**Why (nunt's own words, 2026-12-08, AI-545/546/547 night):** "เปิด mr แบบรวบรวมทีเดียวเพื่อลดการรัน ci pipeline ให้ได้มากที่สุด" — the point is the NUMBER OF PIPELINES: batch every ready branch of a repo into one MR, even for bug fixes from one incident. Earlier (2026-11-10) the reason was not stated. The existing wave exception in `.claude/rules/shipping.md` §2 (AI chat MVP, 2026-10-30) gives the reasons nunt used before: each MR pipeline costs about an hour, runners fail often, and one bot review per card is paid many times. That those reasons apply here too is my reading, not nunt's words.
 
 **How to apply:**
 - For the PAT Phase 5 BOLA cards (BOLA-383..388): each card gets its own branch cut from `main`, pushed, **no MR**; tier-A verifier verdicts on local as usual; at the end of a wave cut `feature/<wave>` from `main` per repo, merge card branches with `--no-ff`, open one MR per repo with a card → AC → verdict table. Wave list: `docs/cards/waves/PAT5-wave1.md`.
