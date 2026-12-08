@@ -58,6 +58,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 
 - [mr-merge.sh misreads bot](reference_mr_merge_sh_misreads_bot_ready_lines.md) — "unclear" on free-worded Result lines; read it, then --accept-findings with the bot's verdict
 - [Prod RDS one-shot psql pod](reference_prod_rds_one_shot_psql_pod.md) — chat-core/KC DBs are RDS; postgres:16 pod, DSN from secret, no --rm -i
+- [QMS two plans → AI flaps](reference_qms_two_active_plans_flap_ai_quota_block.md) — AI-534: rag-core 503/"ระบบขัดข้อง" was ai-agent QUOTA_EXHAUSTED from an exhausted 2nd plan; check AI_DISABLED_BY_QUOTA first
 - [KC prod readiness + 1 replica](project_knowledge_connector_prod_readiness_and_single_replica.md) — readiness 2–3.7s vs 1s probe → 502s; replica pinned 1; migration Job per tag
 
 - [DS tokens built at runtime](reference_ds_tokens_built_at_runtime_probe_provider_not_dist.md) — --ssk-spacing-<step> lives on ssk-theme-provider :host; dist grep finds 0; probe getComputedStyle
