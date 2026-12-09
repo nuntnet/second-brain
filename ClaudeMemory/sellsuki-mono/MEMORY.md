@@ -57,6 +57,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 
 - [Webhook event → worker 899](reference_oc2plus_webhook_new_event_needs_worker_899.md) — new OC2Plus webhook type also needs relay worker GitLab 899 (else quarantined); 530 has no event_type constraint
 
+- [govulncheck GO-2026-6974](reference_govulncheck_go_2026_6974_otel_below_1_47.md) — since 12-09 any Go repo on otel < v1.47 fails dependency_scan; bump the 4 otel modules, not the MR's fault
 - [mr-merge.sh misreads bot](reference_mr_merge_sh_misreads_bot_ready_lines.md) — "unclear" on free-worded Result lines; read it, then --accept-findings with the bot's verdict
 - [Prod RDS one-shot psql pod](reference_prod_rds_one_shot_psql_pod.md) — chat-core/KC DBs are RDS; postgres:16 pod, DSN from secret, no --rm -i
 - [QMS two plans → AI flaps](reference_qms_two_active_plans_flap_ai_quota_block.md) — AI-534: rag-core 503/"ระบบขัดข้อง" was ai-agent QUOTA_EXHAUSTED from an exhausted 2nd plan; check AI_DISABLED_BY_QUOTA first
