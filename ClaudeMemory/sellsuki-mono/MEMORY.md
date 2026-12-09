@@ -25,6 +25,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [Inbox gate not in mr-merge](feedback_mr_merge_does_not_check_inbox_gate.md) — run `inbox.py check <CARD>` before any merge to main; chat-core/console have no develop (AI-545 slipped 12-09)
 - [Bot before merge](feedback_read_review_bot_before_merging.md) — read the bot Result line; green+mergeable ≠ bot passed
 - [Verifier closes, pack for humans](feedback_verifier_closes_cards_review_pack_for_humans.md) — nunt cannot review every AC: verifier verdict counts, human-only rows → review pack, WIP ≤15 In Review
+- [Done ≠ released to prod](feedback_jira_done_is_merged_plus_verified_not_released_to_prod.md) — Done = merged to main + verifier PASS; release tracked separately; the old 'on production' wording in shipping.md §1 misled a sweep (fixed 12-09)
 - [Review-pack buckets](reference_review_pack_buckets_and_card_verdict_lines.md) — 11-24 HUMAN = has any human row (V rows unverified); parse "Card verdict:" lines in verify-2026-11-25
 - [Staging baseline before merge](feedback_capture_staging_baseline_before_the_merge.md) — bug-fix card with a base-then-head staging AC: run the old image before merging; another session may deploy minutes after
 - [Count ACs before Done](feedback_before_closing_card_count_jira_acs_against_verified_rows.md) — Jira `\[ \]` bullets were missed; verify every AC has a verdict + its commit is in the prod tag
