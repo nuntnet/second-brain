@@ -20,3 +20,5 @@ metadata:
 **Why:** ป้องกันการ์ดซ้ำ/ผิดทิศทางตอนแตกงาน. **How to apply:** ก่อนเขียนการ์ด อ่านไฟล์นี้; การ์ด membership-from-contacts คือ **OC-4583** (Invitation Link จาก Contact/Member/Follower, In Progress) — user พิมพ์เลขผิดเป็น OC-4538 ซึ่งคือบั๊ก /v1/me/point* ใน member-api. Open: ให้ Scrapyard ส่ง kg_12m/band มาเพื่อ push ไป BOLA custom field หรือตัด segment ตาม kg ออก. Nav: ทำ generic "custom menu item" + token แลก session, ไม่ยัด tab (SHELL_TABS 4 tab).
 
 เกี่ยวข้อง [[project_oc2275_remaining_blocked_on_decisions]] [[reference_oc2plus_member_page_registry]] [[project_oc_bola_domain_boundary]]
+
+- **Custom CMS กลไกกลาง = OC-4686** (Done, merge main+develop 2026-11-11): ปุ่มลัดหน้าแรก → `/{slug}/x/{menuKey}` → auto form POST token (JWT ES256 60s, JWKS) ออกไปหน้าภายนอกทั้งแท็บ · **ไม่ใช่ micro-frontend/wrapper และไม่มี SDK** (Out of Scope ในการ์ด) · nunt 2026-12-09 เห็นด้วยกับแบบ redirect นี้ ("ก็ดีนะ") · ณ 12-09 ไม่อยู่ใน release 2.4.0 (OC-4931 = T0–T3; CMS เป็น T4) · ฝั่ง CMS (OC-4688/OC-4751) ยัง To Do
