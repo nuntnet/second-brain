@@ -49,7 +49,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [Sprint sweep = deploy](feedback_sprint_sweep_board_column_means_deploy_not_ac_proof.md) — column means deployed, not AC proven
 - [Mock review](feedback_mock_mode_ui_review_check_real_adapter_before_calling_defect.md) — check real adapter before calling a defect
 - [rtk cat strips comments](feedback_rtk_cat_strips_comments_never_use_cat_to_rewrite_files.md) — write files with python bytes
-- [rtk proxy to compare](feedback_compare_command_outputs_with_rtk_proxy.md) — rtk truncates output, hides merge commits in git log, masks go test exit codes; read raw
+- [rtk proxy to compare](feedback_compare_command_outputs_with_rtk_proxy.md) — rtk truncates output, hides merge commits in git log, masks go test exit codes, said "ok" on pushes that never landed (ls-remote after); read raw
 - [Vault CLI default = local docker](reference_vault_cli_default_is_local_docker_vault.md) — unset VAULT_ADDR writes to 127.0.0.1:8200 (docker); staging = VPN URL or Teleport port-forward + OIDC; force-sync ExternalSecret
 - [Vault/prod: hand over commands](user_has_vault_and_prod_access_agent_hands_over_commands.md) — nunt has Vault+prod access
 - [Backticks in "..." execute](reference_backticks_in_double_quoted_python_c_execute.md) — markdown in python -c "…" ran a migration; text goes in a file
@@ -106,6 +106,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [Ladder on a frozen tree](feedback_do_not_edit_a_tree_while_a_test_ladder_compiles_it.md) — editing mid-run = false [build failed], mixed commits
 - [Go / DB / sandbox / test traps](index_go_db_sandbox.md) — sandbox, go cache, pgx/gorm, chat-core test DBs, console e2e ports, ssk-* components, merge traps
 
+- [Local 3P boot traps](reference_local_3p_boot_needs_kafka_and_activity_status_tables.md) — kafka-1 stays Exited after Docker restart → 3P FATAL; member 500s = apply 530 activity-status migrations locally
 - [Local seed-dev account](reference_local_seed_dev_account_nuntnet.md) — nuntnet@gmail.com / 28c87280…; nuntawit@ lacks CCS1 system roles; check via Keto roles namespace
 
 ## Sub-indexes — open when the topic comes up
