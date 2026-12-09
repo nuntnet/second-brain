@@ -128,3 +128,4 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [Console prod pipeline](reference_console_prod_unit_job_flaky_on_prod_runner.md) — fixed in v1.2.7 (1h45m); shared `test` lock blocks prod at night; deploy_production is MANUAL; verify on the site
 - [App registry write perm](project_portal_app_registry_write_permission_welcome_apps.md) — config.update on sellsuki.user:"": dev 4 holders, staging none; Welcome Apps page (Kim) develop-only
 - [catalog-frontend iframe-only](project_catalog_frontend_iframe_only_never_embedded.md) — no workspace host ever embedded it (they embed PIS); CCS3 = first host, needs whitelist + pc.* handlers
+- [Verdict headline ≠ move](feedback_verdict_headline_is_not_the_proposed_move_read_the_section.md) — read the whole verifier section before saying a card closes; release-plan.py matches exact strings
