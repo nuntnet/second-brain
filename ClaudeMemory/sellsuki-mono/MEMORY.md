@@ -129,3 +129,6 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [App registry write perm](project_portal_app_registry_write_permission_welcome_apps.md) — config.update on sellsuki.user:"": dev 4 holders, staging none; Welcome Apps page (Kim) develop-only
 - [catalog-frontend iframe-only](project_catalog_frontend_iframe_only_never_embedded.md) — no workspace host ever embedded it (they embed PIS); CCS3 = first host, needs whitelist + pc.* handlers
 - [Verdict headline ≠ move](feedback_verdict_headline_is_not_the_proposed_move_read_the_section.md) — read the whole verifier section before saying a card closes; release-plan.py matches exact strings
+- [Verifier sweep: disk full](feedback_verifier_sweep_disk_full_dispatch_one_at_a_time.md) — one verifier at a time, small scratch; no mass Done without verdicts
+- [D-049 Vault v14](project_d049_staging_vault_secret_v14_vault_token_changed.md) — only VAULT_TOKEN changed 10-24, no key removed
+- [Hot-lead sender = AI-399](reference_hot_lead_sender_exists_ai399_flag_off_everywhere.md) — sender+guard exist, flag off everywhere; notify UI route; per-workspace group filter undecided
