@@ -48,4 +48,9 @@ Moved out of MEMORY.md 2026-11-05 to keep the index under its read limit.
 
 - [gorm Raw scan + embedded model = empty](reference_gorm_raw_scan_embedded_model_fields_empty.md) — c.* into embedded model leaves fields blank; two reads · share one migrated schema in test/
 - [Viewer = "operator" role](reference_me_workspaces_role_is_operator_for_viewer_gate_on_bundles.md) — /me/workspaces calls a viewer operator; gate console actions on AI-360 bundles
-
+- [Prove-red no head](feedback_prove_red_script_never_pipe_into_head.md) — head kills the restore; commit first; zsh needs ${=pkgs}
+- [Unsandboxed TMPDIR shared](reference_unsandboxed_tmpdir_shared_log_names_collide.md) — sandbox-off $TMPDIR is /var/folders shared by all sessions; unit.log collided 11-20; log to scratchpad with a unique name
+- [Sandbox: nested clone .git/config denied](reference_sandbox_nested_clone_git_config_denied.md) — clone/switch/push in .wt/<repo> unsandboxed; GOCACHE in $TMPDIR
+- [AC invariants: scope + random search](feedback_ac_invariant_wording_random_search_before_verifier.md) — 'exactly/every/never' rows about a limit rule failed 2 verifiers (AI-537); seeded property test first; verifier briefs: no process env
+- [Ladder on a frozen tree](feedback_do_not_edit_a_tree_while_a_test_ladder_compiles_it.md) — editing mid-run = false [build failed], mixed commits
+- [Local 3P boot traps](reference_local_3p_boot_needs_kafka_and_activity_status_tables.md) — kafka-1 stays Exited after Docker restart → 3P FATAL; member 500s = apply 530 activity-status migrations locally

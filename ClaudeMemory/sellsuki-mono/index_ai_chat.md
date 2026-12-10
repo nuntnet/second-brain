@@ -56,3 +56,29 @@ Open the topic file before relying on any line here.
 - [Messenger 24h window](reference_messenger_24h_window_blocks_reminders_and_followups.md) — messaging-backend blocks sends >24h; reminders/follow-ups…
 - [Fact not stored: diagnose](reference_staging_fact_not_stored_diagnosis_chat_core.md) — no value recorded anywhere; psql recipe; enum exact…
 - [Roadmap page](reference_ai_chat_roadmap_artifact.md) — artifact b203dc8a…, source docs/ai-chat-roadmap/index.html, refresh from the signed-in Jira tab
+- [gemini-2.5-flash only](feedback_gemini_25_flash_is_the_kb_answer_model.md) — SUPERSEDED 12-02: retired upstream, prod on gpt-4o-mini
+- [Never cut AI reply](feedback_never_cut_ai_reply_gates_observe_only.md) — business-rule gates log, prompt enforces (D-060)
+- [Console v9 = mess, reset first](feedback_console_v9_frontend_is_a_mess_reset_before_more_screens.md) — no more screens until audit + IA + visual direction agreed with nunt
+- [Console UX rules](feedback_console_ux_story_presets_icons_generic.md) — story/wizard for newcomers, presets not free text, icon+hover not labels, never one industry
+- [QMS two plans → AI flaps](reference_qms_two_active_plans_flap_ai_quota_block.md) — AI-534: rag-core 503/"ระบบขัดข้อง" was ai-agent QUOTA_EXHAUSTED from an exhausted 2nd plan; check AI_DISABLED_BY_QUOTA first
+- [KC prod readiness + 1 replica](project_knowledge_connector_prod_readiness_and_single_replica.md) — readiness 2–3.7s vs 1s probe → 502s; replica pinned 1; migration Job per tag
+- [Playground ≠ live chat](reference_kb_playground_is_not_an_oracle_for_live_chat.md) — KBPreview skips the escalate gates, different retrieval; read decision_traces score instead
+- [Pipeline venv imports main checkout](reference_data_pipeline_venv_imports_main_checkout_not_worktree.md) — ad-hoc python in a data-pipeline worktree needs PYTHONPATH=src; print __file__
+- [PDF worker outside workspace](reference_pdf_extraction_worker_is_outside_workspace.md) — rag_knowledge_base_data_pipline (pdf_layout.py); .codex-worktrees data-pipeline is a different repo
+- [Console shots via e2e mock](reference_console_screenshots_via_e2e_mock_harness.md) — no login needed; own E2E_PORT, unsandboxed, before = detach origin/main
+- [Go rag-core needs go1.25](reference_go_rag_core_needs_go125_toolchain_sonic.md) — sonic v1.14.1 breaks on go1.26 as [build failed]; GOTOOLCHAIN=go1.25.0
+- [chat-core suite under load](reference_chat_core_local_suite_under_load_and_testdb_leftover.md) — timeouts at load ~30 → re-run failed pkgs -p 1; drop the leftover <db>_tp_<hash>
+- [rag-core: no blanket ruff format](reference_rag_core_ruff_format_touches_unrelated_files.md) — `ruff format src tests` rewrites ~34 unrelated files; CI only lints; format own files by path
+- [rag-core branch fixtures](reference_capture_rag_core_branch_fixtures_via_git_archive.md) — git archive + rag-core .venv, drive real ASGI routes; Write hook = stay inside session worktree
+- [ai-agent persona budget](reference_ai_agent_persona_layer_budget_drops_document_checks.md) — head text silently drops completeness check/checklist on gemini docs; diff main vs branch with a real persona
+- [Dump the prompt first](reference_ai_agent_dump_exact_prompt_before_tuning_a_rule.md) — 0.35 with evidence admitted: read answer_trace.condition_match + the exact prompt before tuning a rule (AI-538: "## Page 3" read as age 3)
+- [ai-agent unit suite](reference_ai_agent_unit_suite_sandbox_off_redis_packages_p1.md) — sandbox off, two Redis packages -p 1, GOPROXY=off, no develop branch
+- [Shown instruction = followed](reference_prompt_instruction_shown_is_followed_gate_in_code.md) — ai-agent prompt rule: gate the turn in code, measure guard lines too; English rule leaked Chinese ~1%
+- [Live eval gate](reference_live_llm_eval_must_gate_on_model_written_reply.md) — degrade templates pass language checks; gate on Decision reply; TryChat+MessageRef refused
+- [Local AI stack: no rag-core chunks](reference_local_ai_stack_cannot_return_rag_core_chunks.md) — Procfile.ai-mvp = API only, fake vector store; chunk ACs = tier B staging; KB entry is the local lever
+- [Prod onboarding state 11-17](project_ai_chat_prod_onboarding_state_2026_11_17.md) — CCS prod v1.7.0, Owner chat perms granted by hand, re-grant CronJob suspended, AI-466 replaces OC2Plus route, trial-only plan defaults
+- [Staging deploy: read the job, not the CI file](reference_frontend_staging_deploy_manual_gate_is_in_sre_template.md) — console `deploy_staging` is manual via the SRE template; prove the build by bundle name + last-modified
+- [Console header → chat-core CORS](reference_console_new_request_header_needs_chat_core_cors.md) — AllowHeaders hard-coded; kit traceparent broke staging console 11-23; ship CORS first
+- [Local console logout](reference_local_console_logout_needs_kratos_ui_main.md) — local kratos-ui-go old branch breaks it; use accounts.sellsuki.local/logout; replay with a session before claiming fixed
+- [Console prod pipeline](reference_console_prod_unit_job_flaky_on_prod_runner.md) — fixed in v1.2.7 (1h45m); shared `test` lock blocks prod at night; deploy_production is MANUAL; verify on the site
+- [Hot-lead sender = AI-399](reference_hot_lead_sender_exists_ai399_flag_off_everywhere.md) — sender+guard exist, flag off everywhere; notify UI route; per-workspace group filter undecided

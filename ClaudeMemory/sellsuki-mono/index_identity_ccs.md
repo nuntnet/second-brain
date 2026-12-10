@@ -33,3 +33,7 @@ Moved out of MEMORY.md on 2026-10-11 to keep the root index small. One line per 
 - [Docker ครึ่งตายหลังดิสก์เต็ม](reference_docker_desktop_half_dead_after_disk_full.md) — killall -9 com.docker.backend แล้ว start · ปลุก Kafka/air/Caddy ต่อ
 - [k8s env `$$`→`$`](reference_k8s_env_value_dollar_dollar_becomes_dollar.md) — SQL ผ่าน env ของ pod ใช้ `$x$` · zsh `${=s}` · rtk ตัด curl · glab mr create พังใน monorepo ใช้ glab api
 - [overmind = หลาย instance](reference_overmind_is_many_instances_one_socket_per_proc.md) — ~20 instance socket ละตัว · restart ผ่าน socket ของมัน ห้าม kill pid (ทำพลาด 10-11) · `overmind start -f <Procfile> -l <proc> -s .overmind-<proc>.sock -N -D`
+- [CCS boot reconcile is fatal](reference_ccs_boot_reconcile_fatal_rps_code_first.md) — new preset code: rps migration applied on the env BEFORE the CCS MR merges, or CCS crash-loops
+- [Local seed-dev account](reference_local_seed_dev_account_nuntnet.md) — nuntnet@gmail.com / 28c87280…; nuntawit@ lacks CCS1 system roles; check via Keto roles namespace
+- [Providers patona/poshmedica](reference_providers_patona_poshmedica_company_pickers.md) — prod has no "sellsuki" provider yet (PAT-1529 renames patona); each app's company picker filters its own provider
+- [App registry write perm](project_portal_app_registry_write_permission_welcome_apps.md) — config.update on sellsuki.user:"": dev 4 holders, staging none; Welcome Apps page (Kim) develop-only
