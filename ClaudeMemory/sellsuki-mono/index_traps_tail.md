@@ -43,3 +43,4 @@ Moved out of MEMORY.md 2026-11-17 to keep the index under its read limit.
 - [ai-mvp restart: messaging dies before file-service](reference_ai_mvp_restart_messaging_dies_if_file_service_not_up.md) — FATAL on :8087 at boot; restart messaging once 8087 is up; 50057 never up
 - [Stack add conflicts = stale stack](reference_local_stack_add_conflict_means_stale_stack_simulate_rebuild.md) — simulate rebuild in scratch worktree, backup ref, then rebuild; check binary time
 - [Console local login](reference_console_local_login_and_headless_verify.md) — only chat.sellsuki.local signs in; headless Playwright + localhost Kratos cookie; ai-mvp overmind socket; demo seed
+- [local/stack generated-file conflict](reference_local_stack_generated_file_conflict_merge_in_temp_worktree.md) — temp worktree from local/stack, regen spec.gen.go, ff-only main checkout
