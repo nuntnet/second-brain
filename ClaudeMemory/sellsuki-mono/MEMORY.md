@@ -53,7 +53,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [Inbox ids collide](reference_decision_inbox_ids_collide_across_branches.md) — inbox.py = max+1 of THIS branch; sweep all branches first
 
 - [OC2Plus stack: dev-ensure](reference_oc2plus_local_stack_start_dev_ensure_stale_sockets.md) — stale overmind sockets block start; `scripts/dev-ensure.sh ensure`; member web 5183 not in its registry
-- [ux-ui-check semver](reference_ux_ui_check_semver_for_in_repo_ds.md) — in-repo DS version = 0.0.0+<sha>; member FE has no .claude
+- [ux-ui-check semver](reference_ux_ui_check_semver_for_in_repo_ds.md) — receipts must be file paths; in-repo DS version = 0.0.0+<sha>; member FE has no .claude
 - [Custom-field writers need BAPI lock](reference_oc2plus_custom_field_value_writers_need_bapi_advisory_lock.md) — member_custom_field_value writers take `custom_field:<company>` advisory lock + re-read defs; 3P OC-4875 misses it
 - [Webhook event → worker 899](reference_oc2plus_webhook_new_event_needs_worker_899.md) — new OC2Plus webhook type also needs relay worker GitLab 899 (else quarantined); 530 has no event_type constraint
 
