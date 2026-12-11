@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: reference
   originSessionId: 300c6962-12fa-4740-9aa3-3eb3ab997d45
-  modified: 2026-12-07T03:18:07.171Z
+  modified: 2026-12-11T08:02:17.739Z
 ---
 
 `docs/decisions/INBOX.md` in the monorepo root routinely holds other sessions' uncommitted rows (2026-11-10: D-320 and D-328..D-338 were in the working tree, not in HEAD). `inbox.py add` appends mine to the same file, so `git add docs/decisions/INBOX.md` would commit their rows under my message, and interactive `git add -p` is not supported in this harness.
@@ -19,6 +19,7 @@ What worked:
 **Trap (2026-11-14, AI-442):** the scratch blob file name was reused across turns; when the python step failed on an assert, the shell still ran `hash-object` on the OLD scratch file and staged it, and the commit silently removed four other sessions' committed rows (D-465..468). Rules: chain the python step and `hash-object` with `&&` in the SAME command (or `set -e`), delete the scratch file right after use, and always read `git diff --cached -- <path>` for `-` lines before committing — a removal there is never mine. Also: `inbox.py add` prints the id it actually assigned; read it, ids move while other sessions add rows.
 
 **When the shared INDEX itself holds other sessions' staged files** (2026-12-07, AI-539: `git status` showed dozens of `A` entries — `.context/ladder/...`, `.claude/verify/...`), step 4's "commit with no pathspec" would sweep all of them in. Build the commit off a private index instead: `GIT_INDEX_FILE=<scratch>/tmp.index git read-tree HEAD`, `update-index --cacheinfo` my blobs into it, `write-tree`, `git commit-tree $tree -p HEAD`, `git update-ref refs/heads/<branch> $c $parent`. Then point the SHARED index entries for my paths at the new HEAD blobs (`git update-index --cacheinfo 100644,$(git rev-parse HEAD:<path>),<path>`) — otherwise the shared index still holds the old blob and reads as a staged revert of my commit for the next session that commits.
+**That last step can fail on `.git/index.lock`** (2026-12-11, OC-4875: another session held it twice; `update-ref` had already moved HEAD, so my 3 paths read as staged DELETIONS — a new file I added showed `D `). Never `rm` the lock (it is another session's). Retry at once in a wait loop (python: poll `os.path.exists(".git/index.lock")` up to ~90 s, then `update-index --add --cacheinfo <mode>,<sha>,<path>` from `git ls-tree HEAD -- <path>`, `--add` for new files), and confirm `git diff --cached --stat -- <paths>` is empty before pushing.
 
 Afterwards `git diff -- <path>` still shows the other sessions' rows as unstaged, which is the intended state. Related: [[feedback_parallel_sessions_git_safety]], [[reference_decision_inbox_ids_collide_across_branches]].
 

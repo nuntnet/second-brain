@@ -52,6 +52,8 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [Backticks in "..." execute](reference_backticks_in_double_quoted_python_c_execute.md) — markdown in python -c "…" ran a migration; text goes in a file
 - [Inbox ids collide](reference_decision_inbox_ids_collide_across_branches.md) — inbox.py = max+1 of THIS branch; sweep all branches first
 
+- [OC2Plus stack: dev-ensure](reference_oc2plus_local_stack_start_dev_ensure_stale_sockets.md) — stale overmind sockets block start; `scripts/dev-ensure.sh ensure`; member web 5183 not in its registry
+- [ux-ui-check semver](reference_ux_ui_check_semver_for_in_repo_ds.md) — in-repo DS version = 0.0.0+<sha>; member FE has no .claude
 - [Webhook event → worker 899](reference_oc2plus_webhook_new_event_needs_worker_899.md) — new OC2Plus webhook type also needs relay worker GitLab 899 (else quarantined); 530 has no event_type constraint
 
 - [mr-merge.sh misreads bot](reference_mr_merge_sh_misreads_bot_ready_lines.md) — "unclear" on free-worded Result lines; read it, then --accept-findings with the bot's verdict
