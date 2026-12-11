@@ -1,6 +1,6 @@
 ---
 name: reference_node25_localstorage_jsdom_conflict
-description: "this machine only has Node v25.8.0 installed (via brew, no nvm/fnm/volta) — its built-in global localStorage breaks jsdom's polyfill in vitest, even on pre-existing unrelated spec files"
+description: "default Node (26) breaks vitest+jsdom in OC FE repos (localStorage, and `$setup.t is not a function` on script-setup specs); run with /opt/homebrew/opt/node@20/bin first in PATH = CI image node:20"
 metadata:
   type: reference
   originSessionId: a0710894-5349-411a-b947-f53b13519857
@@ -35,3 +35,13 @@ jsdom** ใน vitest
 เจอครั้งล่าสุดที่ `src/react/i18n/memberLanguage.spec.tsx` (3 เคส, fail หมดทั้งไฟล์)
 ส่วน `ProfilePageImpl.spec.tsx` ที่แตะ localStorage เหมือนกัน**ผ่าน** เพราะห่อ
 `try { … } catch {}` ไว้ — อย่าเอาไฟล์ที่ผ่านมาสรุปว่าไม่ใช่ปัญหา env
+
+## 2026-12-11 — ใช้ node@20 ที่ติดตั้งแล้ว; อาการใหม่ `$setup.t is not a function`
+
+เครื่องมี `/opt/homebrew/opt/node@20/bin` และ `node@22` แล้ว (default ยังเป็น 26.13).
+backoffice FE CI ใช้ `node:20`. บน Node 26 `CustomPagesSection.spec.ts` (OC-4977) fail 57/57 ด้วย
+`TypeError: $setup.t is not a function` (template เรียก `t()` ที่ `const t = tMemberScreens` ใน `<script setup>`)
+และอีก 6 ใน CustomerList.spec / 1 ใน MemberScreensView.spec — fail ทุก commit ของ card branch และบน main checkout ด้วย.
+`PATH=/opt/homebrew/opt/node@20/bin:$PATH npx vitest run` → 57/57 ผ่าน; ทั้ง suite W 2619/2620 = main.
+ข้อความนี้ไม่มีคำว่า localStorage จึงหาไม่เจอจากอาการเดิม — **รัน vitest ของ OC FE บน node@20 เสมอ ก่อนนับ fail ใด ๆ**
+(vue-tsc 582 errors ไม่ขึ้นกับ Node — เท่ากันทั้ง 20 และ 26 และเท่ากับ main)
