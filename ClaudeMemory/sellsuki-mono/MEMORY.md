@@ -60,6 +60,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [Custom-field writers need BAPI lock](reference_oc2plus_custom_field_value_writers_need_bapi_advisory_lock.md) — member_custom_field_value writers take `custom_field:<company>` advisory lock + re-read defs; 3P OC-4875 misses it
 - [Webhook event → worker 899](reference_oc2plus_webhook_new_event_needs_worker_899.md) — new OC2Plus webhook type also needs relay worker GitLab 899 (else quarantined); 530 has no event_type constraint
 
+- [Middleware: never write captured cfg](feedback_fiber_middleware_never_write_captured_config.md) — agent wrote cfg.ProviderCode per request in a shared closure → 1/200 cross-tenant check + race; review factories, add a -race concurrent test
 - [Never chain merges via pipe](feedback_never_chain_mr_merges_through_a_pipe.md) — `| tail &&` merged CCS2 before its CCS backend; one merge per command, GET state before the next
 - [Bot skips Draft MRs](reference_review_bot_skips_draft_mrs_push_to_trigger.md) — undraft does not trigger a review; push a real commit
 - [ai-agent provider = LLM vendor](reference_ai_agent_provider_param_is_llm_vendor_not_ccs_provider.md) — ?provider/ProviderForSource/gate = openrouter, not CCS provider; tenant scoping lives in mgmt (D-591/592); no ai-agent on dev
