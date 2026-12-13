@@ -23,3 +23,8 @@ the exit code. For any ladder you report, run `rtk proxy go test …` and read b
 `build failed`. And never let two background runs write the same output file: the slower, older run wins.
 **2026-11-05 (wave 3):** `npx playwright test … > log` is rewritten too — the file held only "PASS (1) FAIL (1)" plus a one-line error, no Expected/Received. Use `rtk proxy npx playwright …` and strip ANSI (`sed 's/\x1b\[[0-9;]*m//g'`) to read a failure.
 **2026-12-09 (OC-4875):** `git push` through the hook printed "ok" twice while the remote stayed at an older commit — two commits never left the machine and the stack checkout fetched the stale head. After any push you rely on, use `rtk proxy git push …` (read the `old..new  branch -> branch` line) and confirm with `git ls-remote origin refs/heads/<branch>`.
+**🔴 2026-12-13 (staging Provider Owner grant):** `grep … file > list` inside a pipeline was rewritten by rtk into
+emoji-prefixed summary lines ("🔍", "📄"), and a `for p in $(cat list); do … --permission $p --apply` loop then
+WROTE two junk permission codes to a real staging role (Postgres array + Keto tuples). Never build the input of a
+write loop from hook-filtered output: build it in Python from the source file, assert every item is in a known-good
+set, and guard the loop with a pattern (`case "$p" in sellsuki.*) ;; *) skip`). See [[feedback-agents-never-reset-hard-cd-guard]].
