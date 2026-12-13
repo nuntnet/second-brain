@@ -82,3 +82,4 @@ Open the topic file before relying on any line here.
 - [Local console logout](reference_local_console_logout_needs_kratos_ui_main.md) — local kratos-ui-go old branch breaks it; use accounts.sellsuki.local/logout; replay with a session before claiming fixed
 - [Console prod pipeline](reference_console_prod_unit_job_flaky_on_prod_runner.md) — fixed in v1.2.7 (1h45m); shared `test` lock blocks prod at night; deploy_production is MANUAL; verify on the site
 - [Hot-lead sender = AI-399](reference_hot_lead_sender_exists_ai399_flag_off_everywhere.md) — sender+guard exist, flag off everywhere; notify UI route; per-workspace group filter undecided
+- [ai-agent not in make dev](reference_ai_agent_not_in_make_dev_start_via_procfile_ai_mvp.md) — :8101 stays down until started alone from Procfile.ai-mvp on its own socket
