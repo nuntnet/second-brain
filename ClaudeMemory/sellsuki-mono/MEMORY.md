@@ -75,6 +75,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [DS tokens built at runtime](reference_ds_tokens_built_at_runtime_probe_provider_not_dist.md) — --ssk-spacing-<step> lives on ssk-theme-provider :host; dist grep finds 0; probe getComputedStyle
 
 ## Git / branches
+- [bola-backend develop≠main](reference_bola_backend_develop_main_diverged_use_develop_cherry_pick.md) — main-cut branch conflicts with develop; develop MR = `<branch>-develop` cherry-pick
 - [Commit only my lines of a shared dirty file](reference_commit_only_my_lines_of_a_shared_dirty_file_via_update_index.md) — INBOX.md carries other sessions' rows; hash-object + update-index --cacheinfo; if the shared index has others' staged files, commit via a temp GIT_INDEX_FILE + commit-tree
 
 ## Projects / state
