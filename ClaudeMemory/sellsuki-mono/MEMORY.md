@@ -69,7 +69,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [rps backfill Job + --remove](reference_rps_backfill_tool_staging_job_and_remove_mode.md) — run newer tool image as one-off Job (secret keys, alpine sh); bot skips rps MRs → --accept-findings
 - [mr-merge.sh misreads bot](reference_mr_merge_sh_misreads_bot_ready_lines.md) — "unclear" on free-worded Result lines; read it, then --accept-findings with the bot's verdict
 - [Processor, not controller (D-415)](project_sellsuki_is_data_processor_not_controller_d415.md) — end-user/Meta deletion never deletes tenant data; audit + notify owner
-- [messaging: tag = prod deploy](reference_messaging_backend_deploy_staging_from_main_prod_from_tag.md) — main auto-deploys staging; vX.Y.Z tag pipeline auto-deploys prod, no manual gate
+- [messaging deploys](reference_messaging_backend_deploy_staging_from_main_prod_from_tag.md) — main + vX.Y.Z tag pipelines build on their own; both deploy jobs (staging, prod) are manual (play after approval)
 - [Prod RDS one-shot psql pod](reference_prod_rds_one_shot_psql_pod.md) — chat-core/KC DBs are RDS; postgres:16 pod, DSN from secret, no --rm -i
 
 - [DS tokens built at runtime](reference_ds_tokens_built_at_runtime_probe_provider_not_dist.md) — --ssk-spacing-<step> lives on ssk-theme-provider :host; dist grep finds 0; probe getComputedStyle
