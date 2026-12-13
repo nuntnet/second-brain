@@ -67,6 +67,8 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [ai-agent provider = LLM vendor](reference_ai_agent_provider_param_is_llm_vendor_not_ccs_provider.md) — ?provider/ProviderForSource/gate = openrouter, not CCS provider; tenant scoping lives in mgmt (D-591/592); no ai-agent on dev
 - [CCS env facts](reference_ccs_env_facts_invite_host_chat_allowlist_agent_pod.md) — invite host join.*; dev chat allow-list 'insurance' absent; agent pod 127.0.0.1:80
 - [mr-merge.sh misreads bot](reference_mr_merge_sh_misreads_bot_ready_lines.md) — "unclear" on free-worded Result lines; read it, then --accept-findings with the bot's verdict
+- [Processor, not controller (D-415)](project_sellsuki_is_data_processor_not_controller_d415.md) — end-user/Meta deletion never deletes tenant data; audit + notify owner
+- [messaging: tag = prod deploy](reference_messaging_backend_deploy_staging_from_main_prod_from_tag.md) — main auto-deploys staging; vX.Y.Z tag pipeline auto-deploys prod, no manual gate
 - [Prod RDS one-shot psql pod](reference_prod_rds_one_shot_psql_pod.md) — chat-core/KC DBs are RDS; postgres:16 pod, DSN from secret, no --rm -i
 
 - [DS tokens built at runtime](reference_ds_tokens_built_at_runtime_probe_provider_not_dist.md) — --ssk-spacing-<step> lives on ssk-theme-provider :host; dist grep finds 0; probe getComputedStyle
