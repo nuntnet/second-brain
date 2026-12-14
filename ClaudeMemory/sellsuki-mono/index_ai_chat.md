@@ -83,3 +83,4 @@ Open the topic file before relying on any line here.
 - [Console prod pipeline](reference_console_prod_unit_job_flaky_on_prod_runner.md) — fixed in v1.2.7 (1h45m); shared `test` lock blocks prod at night; deploy_production is MANUAL; verify on the site
 - [Hot-lead sender = AI-399](reference_hot_lead_sender_exists_ai399_flag_off_everywhere.md) — sender+guard exist, flag off everywhere; notify UI route; per-workspace group filter undecided
 - [ai-agent not in make dev](reference_ai_agent_not_in_make_dev_start_via_procfile_ai_mvp.md) — :8101 stays down until started alone from Procfile.ai-mvp on its own socket
+- [Reply-path redesign 12-14](project_ai_chat_reply_path_redesign_decisions_2026_12_14.md) — nunt approved 6 decisions: bot stays on no-evidence, auto-return + chat moves + follow-up on by default; doc PROPOSAL, conflicts AI-446/AI-357
