@@ -70,6 +70,8 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [mr-merge.sh misreads bot](reference_mr_merge_sh_misreads_bot_ready_lines.md) — "unclear" on free-worded Result lines; read it, then --accept-findings with the bot's verdict
 - [Processor, not controller (D-415)](project_sellsuki_is_data_processor_not_controller_d415.md) — end-user/Meta deletion never deletes tenant data; audit + notify owner
 - [messaging deploys](reference_messaging_backend_deploy_staging_from_main_prod_from_tag.md) — main + vX.Y.Z tag pipelines build on their own; both deploy jobs (staging, prod) are manual (play after approval)
+- [rag-core-python DSN = +asyncpg](reference_rag_core_python_prod_dsn_is_sqlalchemy_asyncpg.md) — strip `+asyncpg` in the psql pod or it hits the local socket
+- [Drive OAuth worker = data-pipeline CronJob](reference_drive_oauth_worker_is_data_pipeline_cronjob.md) — KC audience → rag-core visibility mapping lives outside the workspace
 - [Prod RDS one-shot psql pod](reference_prod_rds_one_shot_psql_pod.md) — chat-core/KC DBs are RDS; postgres:16 pod, DSN from secret, no --rm -i
 
 - [DS tokens built at runtime](reference_ds_tokens_built_at_runtime_probe_provider_not_dist.md) — --ssk-spacing-<step> lives on ssk-theme-provider :host; dist grep finds 0; probe getComputedStyle
