@@ -13,3 +13,4 @@ Test-tooling traps and recipes (moved out of MEMORY.md on 2026-11-02 to keep the
 - [Prompt A/B via /llm](reference_ai_agent_prompt_ab_via_fake_llm_dump_and_llm_route.md) — fakeLLM dump + replay; history must end with current bubble
 - [Console vitest traps](reference_console_vitest_maxworkers_and_eslint_in_tests.md) — --maxWorkers needs --minWorkers=1; eslint config only via CLI child process; guard counts matches
 - [Text grader: unseen opposite replies](feedback_text_grader_needs_unseen_opposite_replies.md) — own gold passing proves nothing; dotted times, split negation, short terms in longer words
+- [TestErasure flaky](reference_chat_core_testerasure_flaky_clock_file_id.md) — chat-core fixture file id from the clock collides ~1/100; rerun alone, not your change
