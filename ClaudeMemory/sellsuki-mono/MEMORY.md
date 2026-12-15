@@ -96,7 +96,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 
 ## Sub-indexes — open when the topic comes up (AI chat traps, git/CI/worktree traps, Go/sandbox traps and CCS/identity traps live there, not here)
 - [AI chat / KB](index_ai_chat.md) — KB eval, staging recipes, console, rag-core, Vault (incl. everything formerly listed here)
-- [Tests](index_tests.md) — slog, testify, Robot, axe, jsdom, DB-test -p 1, scenario harness, prompt A/B
+- [Tests](index_tests.md) — slog, testify (AssertNotCalled arg count), Robot, axe, jsdom, DB-test -p 1, scenario harness, prompt A/B
 - [Identity / CCS / rps](index_identity_ccs.md) — Kratos, Keto, rps, CCS config, local traps
 - [BOLA](index_bola.md) — deploy, access model, LINE/LIFF, contact, APM
 - [OC2Plus](index_oc2plus.md) — prod DB, member app, 3rd-party API, loyalty, consent
