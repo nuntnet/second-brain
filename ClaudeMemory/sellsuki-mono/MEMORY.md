@@ -22,7 +22,8 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [Sharpen sprint cards first](feedback_sharpen_before_implementing_sprint_cards.md) — nunt 12-11: cards pulled from a sprint list get /sharpen + content re-check before any build
 - [Tests from card](feedback_tests_derive_from_the_card_not_the_code.md) — card = SSOT, never fit expected to code
 - [Standing approval staging](feedback_standing_approval_merge_deploy_staging_after_gates.md) — gates green → merge/deploy staging myself · prod still ask
-- [MR per wave, not per card](feedback_open_mr_per_wave_or_batch_not_per_card.md) — nunt 11-10 on the PAT5 BOLA set; scope beyond it not confirmed
+- [MR per wave, not per card](feedback_open_mr_per_wave_or_batch_not_per_card.md) — default everywhere since 11-13; OC 12-11: one MR/repo → develop, close per-card MRs, main MR later
+- [Merged ≠ on dev](feedback_merged_to_develop_is_not_on_dev_check_post_merge_pipeline.md) — develop's post-merge pipeline can fail and skip deploy; check it + the served bundle before tier B
 - [Wave/ledger first](feedback_check_wave_lists_and_ledger_before_starting_a_card.md) — grep waves/*.md + docs/cards/<CARD>.md before briefing; wave card = no MR
 - [Inbox gate not in mr-merge](feedback_mr_merge_does_not_check_inbox_gate.md) — run `inbox.py check <CARD>` before any merge to main; chat-core/console have no develop (AI-545 slipped 12-09)
 - [Bot before merge](feedback_read_review_bot_before_merging.md) — read the bot Result line; green+mergeable ≠ bot passed
