@@ -77,6 +77,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [Drive OAuth worker = data-pipeline CronJob](reference_drive_oauth_worker_is_data_pipeline_cronjob.md) — KC audience → rag-core visibility mapping lives outside the workspace
 - [Prod RDS one-shot psql pod](reference_prod_rds_one_shot_psql_pod.md) — chat-core/KC DBs are RDS; postgres:16 pod, DSN from secret, no --rm -i
 
+- [ssk-button width=full](reference_ssk_button_width_takes_tokens_full_not_100_percent.md) — `100%` is dropped silently; assert the inner shadow button's width
 - [DS tokens built at runtime](reference_ds_tokens_built_at_runtime_probe_provider_not_dist.md) — --ssk-spacing-<step> lives on ssk-theme-provider :host; dist grep finds 0; probe getComputedStyle
 
 - [kratos-ui return_to guard](reference_kratos_ui_return_to_guard_refuses_bola_hosts.md) — "original URL is not allowed" = kratos-ui PAT-1526 guard (CCS domains + WHITELIST_DOMAIN), not ory-helm; BOLA hosts fixed via !205/!206
