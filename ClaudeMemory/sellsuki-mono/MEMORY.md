@@ -65,6 +65,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 
 - [Middleware: never write captured cfg](feedback_fiber_middleware_never_write_captured_config.md) — agent wrote cfg.ProviderCode per request in a shared closure → 1/200 cross-tenant check + race; review factories, add a -race concurrent test
 - [Commit with a pathspec](feedback_commit_with_pathspec_shared_index_has_other_sessions_staged_work.md) — root index holds other sessions' staged files; a failed step + bare `git commit` committed their AI-469 deletion under my message 12-13; `git commit -- <paths>`
+- [TMPDIR shared](reference_tmpdir_is_shared_between_sessions_use_scratchpad.md) — /tmp/claude-501 is every session's; I ran another session's c.py and made an empty root commit 12-15; scripts go in the scratchpad
 - [MR create denied on relayed OK](reference_auto_mode_denies_mr_create_on_peer_relayed_approval.md) — side session: ask nunt there directly before opening MRs, early enough for CI
 - [Never chain merges via pipe](feedback_never_chain_mr_merges_through_a_pipe.md) — `| tail &&` merged CCS2 before its CCS backend; one merge per command, GET state before the next
 - [Bot skips Draft MRs](reference_review_bot_skips_draft_mrs_push_to_trigger.md) — undraft does not trigger a review; push a real commit
