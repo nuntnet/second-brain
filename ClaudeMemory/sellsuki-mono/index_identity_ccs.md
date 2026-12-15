@@ -37,3 +37,5 @@ Moved out of MEMORY.md on 2026-10-11 to keep the root index small. One line per 
 - [Local seed-dev account](reference_local_seed_dev_account_nuntnet.md) — nuntnet@gmail.com / 28c87280…; nuntawit@ lacks CCS1 system roles; check via Keto roles namespace
 - [Providers patona/poshmedica](reference_providers_patona_poshmedica_company_pickers.md) — prod has no "sellsuki" provider yet (PAT-1529 renames patona); each app's company picker filters its own provider
 - [App registry write perm](project_portal_app_registry_write_permission_welcome_apps.md) — config.update on sellsuki.user:"": dev 4 holders, staging none; Welcome Apps page (Kim) develop-only
+- [Chat manage ⊇ read](project_chat_manage_always_includes_read_ai587.md) — nunt 12-15 (AI-587): no "configure but not read" role
+- [ListRoles order ties](reference_rps_listroles_order_has_no_tiebreaker.md) — paging while writing can skip a role silently; check completeness
