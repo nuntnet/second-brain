@@ -48,3 +48,9 @@ session's Procfile before trusting anything else.
 
 Generalised: **a 404 from your own service looks identical to "they never sent
 it".** Confirm the bottom layer serves before reasoning about the top one.
+
+**Also blocks chat-core contact erasure (2026-12-11, AI-558):** the sweep (`POST /internal/erasure-requests/sweep`)
+publishes to Kafka, then calls messaging `POST /internal/chat/erasure`, which is 404 with the chat module off, so
+chat-core's own delete step never runs. Local needs both: the topic `ai-chat.events.customer_erased` (no seed script
+creates it; made by hand that day) and messaging from `Procfile.ai-mvp`. Do not sweep with only the topic in place:
+the event goes out and the run then fails.

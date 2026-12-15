@@ -13,3 +13,5 @@ metadata:
 Also: after editing `Procfile.ai-mvp`, `overmind restart <name> -s .overmind-ai-mvp.sock` keeps the OLD command line. Only `scripts/ai-mvp-restart.sh` (quits and restarts the whole socket, ~1–4 min) picks up the edit. Check with `ps eww -p <pid> | tr ' ' '\n' | grep '^VAR='`.
 
 **How to apply:** before trusting a local verifier run, check for more than one `backend/sellsuki-chat-core/tmp/main` process and list `.overmind*.sock`. Related: [[reference-overmind-start-d-does-not-start-one-process-use-restart]].
+
+2026-12-11 (AI-558), a worse form: an old instance whose **socket file was gone** (so `ls .overmind*.sock` and `overmind status` did not show it) still ran air on the same checkout. Merging into `local/stack` made both airs rebuild, and the OLD one took :8099, with the wrong env. So list instances with `ps -axo pid,lstart,command | grep "overmind start"`, and after every rebuild walk the listener's parents (`lsof -t` → `ps -o ppid=`) up to your own overmind. Stopping someone else's instance needs nunt's yes.

@@ -21,6 +21,7 @@ Moved out of MEMORY.md 2026-11-05 to keep the index under its read limit.
 - [go cache after ENFILE](reference_go_build_cache_corrupt_after_enfile_io_fs_not_in_std.md) — "io/fs is not in std" = corrupt shared cache; private…
 
 - [ENFILE corrupts go cache](reference_enfile_outage_corrupts_go_build_cache_and_kills_air_watchers.md) — air rebuilds fail silently, old binaries served; go clean -cache + overmind restart -s
+- [go cache: silent wrong test build](reference_go_cache_stores_wrong_test_build_when_file_edited_mid_compile.md) — fails 10/10 on default GOCACHE, passes on a fresh one, no cache error printed
 - [Lead-vocab guard trap](reference_chat_core_lead_vocabulary_guard_substring_trap.md) — chat-core guard bans warm/hot/cold and substring "stage" (TestAgent!)
 - [ai-agent confidence = 3 bands](reference_ai_agent_confidence_score_is_three_band.md) — Score is 0.1/0.35/0.95; thresholds in (0.35,0.95] all behave alike (D-193)
 - [Pre-push blocks fake creds](reference_gstack_prepush_blocks_fake_credentials_in_tests.md) — assemble test secrets at run time, no --no-verify
