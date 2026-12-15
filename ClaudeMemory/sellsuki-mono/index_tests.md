@@ -12,3 +12,4 @@ Test-tooling traps and recipes (moved out of MEMORY.md on 2026-11-02 to keep the
 - [KB table sample](reference_rag_core_structured_table_sample_staging_empty_generate_from_rag_core_code.md) — staging 0 tables 10-29; generate pages with rag-core's own…
 - [Prompt A/B via /llm](reference_ai_agent_prompt_ab_via_fake_llm_dump_and_llm_route.md) — fakeLLM dump + replay; history must end with current bubble
 - [Console vitest traps](reference_console_vitest_maxworkers_and_eslint_in_tests.md) — --maxWorkers needs --minWorkers=1; eslint config only via CLI child process; guard counts matches
+- [Text grader: unseen opposite replies](feedback_text_grader_needs_unseen_opposite_replies.md) — own gold passing proves nothing; dotted times, split negation, short terms in longer words
