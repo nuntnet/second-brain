@@ -86,6 +86,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 
 ## Git / branches
 - [bola-backend develop≠main](reference_bola_backend_develop_main_diverged_use_develop_cherry_pick.md) — main-cut branch conflicts with develop; develop MR = `<branch>-develop` cherry-pick
+- [sellercenter develop MR](reference_sellercenter_develop_mr_needs_cherry_pick_branch.md) — main has SukiSpace work develop lacks; clean merge still drags 46 commits → `<branch>-develop` cherry-pick; main checkout's node_modules is stale
 - [Commit only my lines of a shared dirty file](reference_commit_only_my_lines_of_a_shared_dirty_file_via_update_index.md) — INBOX.md carries other sessions' rows; hash-object + update-index --cacheinfo; if the shared index has others' staged files, commit via a temp GIT_INDEX_FILE + commit-tree
 
 ## Projects / state
