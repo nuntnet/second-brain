@@ -84,6 +84,8 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 
 - [kratos-ui return_to guard](reference_kratos_ui_return_to_guard_refuses_bola_hosts.md) — "original URL is not allowed" = kratos-ui PAT-1526 guard (CCS domains + WHITELIST_DOMAIN), not ory-helm; BOLA hosts fixed via !205/!206
 
+- [Fiber 4 KB → 431](reference_fiber_4kb_header_431_large_cookies.md) — "no permission"/missing text in nunt's browser = 431 from large cookies; 16 KB buffer fix (CCS, pis-api, i18n done)
+
 ## Git / branches
 - [bola-backend develop≠main](reference_bola_backend_develop_main_diverged_use_develop_cherry_pick.md) — main-cut branch conflicts with develop; develop MR = `<branch>-develop` cherry-pick
 - [sellercenter develop MR](reference_sellercenter_develop_mr_needs_cherry_pick_branch.md) — main has SukiSpace work develop lacks; clean merge still drags 46 commits → `<branch>-develop` cherry-pick; main checkout's node_modules is stale
