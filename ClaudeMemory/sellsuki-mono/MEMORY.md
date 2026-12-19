@@ -74,6 +74,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [rps backfill Job + --remove](reference_rps_backfill_tool_staging_job_and_remove_mode.md) — run newer tool image as one-off Job (secret keys, alpine sh); bot skips rps MRs → --accept-findings
 - [mr-merge.sh misreads bot](reference_mr_merge_sh_misreads_bot_ready_lines.md) — "unclear" on free-worded Result lines; read it, then --accept-findings with the bot's verdict
 - [Processor, not controller (D-415)](project_sellsuki_is_data_processor_not_controller_d415.md) — end-user/Meta deletion never deletes tenant data; audit + notify owner
+- [AI chat staging deploy modes](reference_ai_chat_staging_deploy_modes_per_repo.md) — ai-agent auto-deploys (eks cluster, not in teleport ctx); chat-core/console manual; migration Job first
 - [messaging deploys](reference_messaging_backend_deploy_staging_from_main_prod_from_tag.md) — main + vX.Y.Z tag pipelines build on their own; both deploy jobs (staging, prod) are manual (play after approval)
 - [rag-core-python DSN = +asyncpg](reference_rag_core_python_prod_dsn_is_sqlalchemy_asyncpg.md) — strip `+asyncpg` in the psql pod or it hits the local socket
 - [Drive OAuth worker = data-pipeline CronJob](reference_drive_oauth_worker_is_data_pipeline_cronjob.md) — KC audience → rag-core visibility mapping lives outside the workspace
