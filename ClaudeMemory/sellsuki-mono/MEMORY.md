@@ -86,6 +86,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 
 - [kratos-ui return_to guard](reference_kratos_ui_return_to_guard_refuses_bola_hosts.md) — "original URL is not allowed" = kratos-ui PAT-1526 guard (CCS domains + WHITELIST_DOMAIN), not ory-helm; BOLA hosts fixed via !205/!206
 
+- [Pane blocks cross-host XHR](reference_browser_pane_blocks_cross_origin_xhr_on_sellsuki_local.md) — CCS3/bola FE render empty in the pane (ERR_BLOCKED_BY_CLIENT); headless Playwright via bola-frontend node_modules; also: `go build ./cmd/bola_server/` overwrites a tracked binary
 - [Fiber 4 KB → 431](reference_fiber_4kb_header_431_large_cookies.md) — "no permission"/missing text in nunt's browser = 431 from large cookies; 16 KB buffer fix (CCS, pis-api, i18n done)
 
 ## Git / branches

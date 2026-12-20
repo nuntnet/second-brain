@@ -12,3 +12,5 @@ Hit 2026-09-30 on MR !205 (backend/bola-backend). `git check-ignore -v cmd/bola_
 - Same trap class as the bare `.gitignore` in oc2plus member-api ([[reference_member_api_service_urls_were_never_set]]).
 
 **How to apply:** after `git add` in bola-backend run `git status --short` and confirm every NEW file is `A `, and build the *committed* tree (fresh `git worktree add` of the pushed branch) before opening the MR — a build in the working directory hides this because the files exist on disk. Fix at the source is anchoring the rule to `/bola_server`; not done yet (separate card/MR). `git worktree remove` without `--force` still succeeds when the only leftovers are ignored files, so it will not warn you either.
+
+**Second trap, same name (2026-12-20, BOLA-441):** a 48 MB binary `bola_server` is TRACKED at the bola-backend repo root. `go build ./cmd/bola_server/` (no `-o`) overwrites it, and `git status` shows it modified. Build with `-o /dev/null`; if it already happened, `git checkout -- bola_server` before staging.
