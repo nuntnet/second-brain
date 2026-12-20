@@ -68,6 +68,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [TMPDIR shared](reference_tmpdir_is_shared_between_sessions_use_scratchpad.md) — /tmp/claude-501 is every session's; I ran another session's c.py and made an empty root commit 12-15; scripts go in the scratchpad
 - [MR create denied on relayed OK](reference_auto_mode_denies_mr_create_on_peer_relayed_approval.md) — side session: ask nunt there directly before opening MRs, early enough for CI
 - [Never chain merges via pipe](feedback_never_chain_mr_merges_through_a_pipe.md) — `| tail &&` merged CCS2 before its CCS backend; one merge per command, GET state before the next
+- [Bot silent: bola-backend, CCS2](reference_review_bot_silent_on_bola_backend_and_ccs2.md) — no bot review since !323 / !54 (12-11); independent subagent review + --accept-findings
 - [Bot skips Draft MRs](reference_review_bot_skips_draft_mrs_push_to_trigger.md) — undraft does not trigger a review; push a real commit
 - [ai-agent provider = LLM vendor](reference_ai_agent_provider_param_is_llm_vendor_not_ccs_provider.md) — ?provider/ProviderForSource/gate = openrouter, not CCS provider; tenant scoping lives in mgmt (D-591/592); no ai-agent on dev
 - [CCS env facts](reference_ccs_env_facts_invite_host_chat_allowlist_agent_pod.md) — invite host join.*; dev chat allow-list 'insurance' absent; agent pod 127.0.0.1:80

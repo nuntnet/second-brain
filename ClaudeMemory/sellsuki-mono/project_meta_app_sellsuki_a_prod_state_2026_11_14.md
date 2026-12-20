@@ -1,12 +1,14 @@
 ---
 name: project_meta_app_sellsuki_a_prod_state_2026_11_14
-description: "Prod Meta app \"Sellsuki - A\" (323033617839137) observed 2026-11-14 — Development mode, feed unsubscribed, webhook fields at v27.0 vs Graph calls v25.0, login config 1459004999493010 = 3 pages_* perms, all Standard access"
+description: "Prod Meta app \"Sellsuki - A\" (323033617839137): since ≤2026-12-20 LIVE with Advanced access granted for pages_messaging/manage_metadata/show_list/read_engagement/read_user_content (+public_profile, email, Business Asset User Profile Access); Human Agent, pages_manage_engagement, business_management still Standard. Older 11-14/11-23 baseline below"
 metadata:
   node_type: memory
   type: project
   originSessionId: 17b79f90-4e6f-4d55-85bf-48f14625212a
   modified: 2026-11-23T05:32:48.498Z
 ---
+
+**2026-12-20 update (read-only, nunt's Chrome, App Review → Permissions and Features):** App Mode switch = **Live**. Advanced access granted: `pages_messaging` (5.4K calls), `pages_manage_metadata`, `pages_show_list`, `pages_read_engagement`, `pages_read_user_content`, `public_profile`, `email`, Business Asset User Profile Access. Still Standard / not requested: Human Agent (7-day human_agent tag), `pages_manage_engagement`, `business_management`, all instagram_*. When review was approved is not recorded here.
 
 Read-only check in Meta for Developers (nunt signed in in the in-app browser), 2026-11-14, for AI-442 (FB comment → private reply):
 - App mode Development; App Review not submitted; every `pages_*` permission at Standard access.
