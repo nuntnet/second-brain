@@ -19,3 +19,8 @@ not just what I added.
 others are staged) or the temp-index recipe ([[reference_commit_only_my_lines_of_a_shared_dirty_file_via_update_index]]).
 After a temp-index commit, `git reset -q HEAD -- <my paths>` so the shared index does not hold stale copies of my files.
 Never `;`-chain a commit after a step that can fail; use `&&` from the first write. Always `git show --stat` the commit.
+
+**Trap inside the fix (2026-12-22):** `git commit -- <path>` commits the WORKING-TREE content of that path, not what
+was put in the index. So `update-index --cacheinfo` (my lines only) followed by `git commit -- …/INBOX.md` committed
+the whole dirty INBOX.md (other sessions' 176 lines) under my message. For a shared dirty file (INBOX.md) the only
+safe path is the temp-index + `commit-tree` + `update-ref` recipe; never name that file in a pathspec commit.
