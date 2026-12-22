@@ -1,11 +1,21 @@
 ---
 name: index_ai_chat
-description: "Sub-index of memories for AI Chat Platform — moved out of MEMORY.md 2026-09-27 to keep the loaded index under its size limit"
+description: Sub-index of memories for AI Chat Platform — moved out of MEMORY.md 2026-09-27 to keep the loaded index under its size limit
 metadata:
+  node_type: memory
   type: reference
+  originSessionId: ce728c58-5ecc-44e7-9e4f-9ab68d5393d4
+  modified: 2026-12-22T12:18:49.797Z
 ---
 
 # AI Chat Platform — sub-index
+
+- [ai-agent provider = LLM vendor](reference_ai_agent_provider_param_is_llm_vendor_not_ccs_provider.md) — ?provider/ProviderForSource/gate = openrouter, not CCS provider; tenant scoping lives in mgmt (D-591/592); no ai-agent on dev
+- [messaging deploys](reference_messaging_backend_deploy_staging_from_main_prod_from_tag.md) — main + vX.Y.Z tag pipelines build on their own; both deploy jobs (staging, prod) are manual (play after approval)
+- [rag-core-python DSN = +asyncpg](reference_rag_core_python_prod_dsn_is_sqlalchemy_asyncpg.md) — strip `+asyncpg` in the psql pod or it hits the local socket
+- [Drive OAuth worker = data-pipeline CronJob](reference_drive_oauth_worker_is_data_pipeline_cronjob.md) — KC audience → rag-core visibility mapping lives outside the workspace
+- [Prod RDS one-shot psql pod](reference_prod_rds_one_shot_psql_pod.md) — chat-core/KC DBs are RDS; postgres:16 pod, DSN from secret, no --rm -i
+- [Staging temperature NULL](project_staging_workspaces_temperature_null_provider_default.md) — all 50 staging workspaces send no temperature (provider default); 0.2 platform default proposed, undecided
 
 Open the topic file before relying on any line here.
 

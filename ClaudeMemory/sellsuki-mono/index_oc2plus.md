@@ -2,6 +2,11 @@
 
 Moved out of MEMORY.md on 2026-10-11. One line per memory; open the file before relying on it.
 
+- [OC2Plus stack: dev-ensure](reference_oc2plus_local_stack_start_dev_ensure_stale_sockets.md) — stale overmind sockets block start; `scripts/dev-ensure.sh ensure`; member web 5183 not in its registry
+- [ux-ui-check semver](reference_ux_ui_check_semver_for_in_repo_ds.md) — receipts must be file paths; in-repo DS version = 0.0.0+<sha>; member FE has no .claude
+- [Custom-field writers need BAPI lock](reference_oc2plus_custom_field_value_writers_need_bapi_advisory_lock.md) — member_custom_field_value writers take `custom_field:<company>` advisory lock + re-read defs; 3P OC-4875 misses it
+- [Webhook event → worker 899](reference_oc2plus_webhook_new_event_needs_worker_899.md) — new OC2Plus webhook type also needs relay worker GitLab 899 (else quarantined); 530 has no event_type constraint
+
 - [Prod DB + state 2026-10-02](reference_oc2plus_prod_db_access_and_state_2026_10_02.md) — วิธีอ่าน DB prod (RDS ต่อตรง, ชื่อ key ใน secret ไม่ตรง env, psql keg-only) · prod รัน image พ.ย. 2025 · ค้าง 55 migration · เบอร์ซ้ำ 2 กลุ่มทำให้ unique index ล้ม
 - [dev deploy ทำ flag หาย](reference_dev_3rdparty_deploy_dropped_consent_flag.md) · [svc URL ไม่เคยตั้ง](reference_member_api_service_urls_were_never_set.md) · [API key ไม่เคยตั้ง](reference_member_api_file_service_api_key_never_set.md) · [consent owner_id](reference_consent_service_owner_id_is_a_bare_uuid.md) · [OTP action row](reference_messaging_otp_needs_a_message_action_row.md)
 - [LINE optional](project_oc4207_line_optional_design.md) · [Epic triage](project_oc_epic_backlog_triage.md) · [OC×BOLA](project_oc_bola_domain_boundary.md) · [4267](project_oc4267_standalone_no_qms.md) · [Not store](reference_oc2plus_company_not_store.md) · [Tier config](project_oc2plus_tier_is_per_company_config.md) · [FE red](reference_oc2plus_backoffice_fe_red_on_develop.md) · [CI skips](reference_backoffice_fe_ci_skips_all_tests.md) · [FE→branch](reference_oc2plus_backoffice_fe_local_against_branch_api.md)

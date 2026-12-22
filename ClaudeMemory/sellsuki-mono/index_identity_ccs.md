@@ -3,6 +3,9 @@
 Moved out of MEMORY.md on 2026-10-11 to keep the root index small. One line per memory; open the file before relying on it.
 
 ## Identity / CCS / rps
+- [CCS env facts](reference_ccs_env_facts_invite_host_chat_allowlist_agent_pod.md) — invite host join.*; dev chat allow-list 'insurance' absent; agent pod 127.0.0.1:80
+- [rps backfill Job + --remove](reference_rps_backfill_tool_staging_job_and_remove_mode.md) — run newer tool image as one-off Job (secret keys, alpine sh); bot skips rps MRs → --accept-findings
+- [kratos-ui return_to guard](reference_kratos_ui_return_to_guard_refuses_bola_hosts.md) — "original URL is not allowed" = kratos-ui PAT-1526 guard (CCS domains + WHITELIST_DOMAIN), not ory-helm; BOLA hosts fixed via !205/!206
 - [rps cache ไม่เคยเปิด](reference_rps_permission_cache_is_never_enabled.md) — ถอนสิทธิ์มีผลทันทีทุก env
 - [preset ถูก copy](reference_preset_copy_vs_shared_role.md) — AI-252 (2026-09-28) CCS develop มี reconciler แล้ว
 - [dev ไร้ system admin](reference_dev_has_no_provider_owner_role_or_system_admin.md) — seed ผ่าน rps gRPC เท่านั้น

@@ -13,7 +13,6 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [No bug card](feedback_no_bug_card_for_in_sprint_fixes.md) · [Codex](feedback_user_runs_codex_in_parallel.md) · [Push often](feedback_commit_push_along_the_way.md) · [Git flow](feedback_git_flow_main_develop_main.md) (main→develop test→same branch to main) · [No promo MR](feedback_no_develop_to_main_promotion_mrs.md) · [Git safety](feedback_parallel_sessions_git_safety.md) · [List MRs](feedback_list_open_mrs_before_opening_one.md) · [OC↔PAT](feedback_oc_pat_board_ownership_rule.md) · [OC→develop](feedback_oc2plus_merge_to_develop.md) (partly superseded) · [PIS FF](feedback_ff_only_force_push_ok.md) · [No tiny cards](feedback_no_tiny_cards_bundle_as_ac.md)
 - [Quality = default, not a flag](feedback_quality_behaviour_is_default_not_a_flag.md) — nunt 12-10: no per-workspace hidden flags for quality/safety behaviour; ship as default, gate on staging
 - [Reply quality = 100%](feedback_ai_reply_quality_target_is_100_percent.md) — nunt 12-21: AI reply ACs on staging target 100% of measured turns; report N/M and every failing turn
-- [Staging temperature NULL](project_staging_workspaces_temperature_null_provider_default.md) — all 50 staging workspaces send no temperature (provider default); 0.2 platform default proposed, undecided
 - [No vertical logic in code](feedback_ai_chat_no_vertical_business_logic_in_code.md) — AI chat is multi-business: words/patterns/vertical = per-workspace data + presets; code = generic engine only (AI-557 regressed this 12-12)
 - [Generator no rmtree](feedback_generator_must_not_wipe_shared_dirs.md) — write only marker files
 - [Nested po-lead](feedback_nested_po_lead_loses_drafts_write_to_files.md) — spawn writers from main session, write to files
@@ -30,7 +29,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [Inbox gate not in mr-merge](feedback_mr_merge_does_not_check_inbox_gate.md) — run `inbox.py check <CARD>` before any merge to main; chat-core/console have no develop (AI-545 slipped 12-09)
 - [Bot before merge](feedback_read_review_bot_before_merging.md) — read the bot Result line; green+mergeable ≠ bot passed
 - [Verifier closes, pack for humans](feedback_verifier_closes_cards_review_pack_for_humans.md) — nunt cannot review every AC: verifier verdict counts, human-only rows → review pack, WIP ≤15 In Review
-- [Done ≠ released to prod](feedback_jira_done_is_merged_plus_verified_not_released_to_prod.md) — Done = merged to main + verifier PASS; release tracked separately; the old 'on production' wording in shipping.md §1 misled a sweep (fixed 12-09)
+- [Done ≠ released to prod](feedback_jira_done_is_merged_plus_verified_not_released_to_prod.md) — Done = merged to main + verifier PASS; release tracked separately
 - [Review-pack buckets](reference_review_pack_buckets_and_card_verdict_lines.md) — 11-24 HUMAN = has any human row (V rows unverified); parse "Card verdict:" lines in verify-2026-11-25
 - [Staging baseline before merge](feedback_capture_staging_baseline_before_the_merge.md) — bug-fix card with a base-then-head staging AC: run the old image before merging; another session may deploy minutes after
 - [Count ACs before Done](feedback_before_closing_card_count_jira_acs_against_verified_rows.md) — Jira `\[ \]` bullets were missed; verify every AC has a verdict + its commit is in the prod tag
@@ -42,7 +41,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [Ask with full context](feedback_ask_decisions_with_full_context_not_bare_lists.md) — what/why/options+cost/recommendation
 - [Data-page prototype review](feedback_prototype_review_controls_feasibility_date_ranges.md) — every control live (scripted), feasibility per number on the page, per-customer cycles/date range, one summary + one tab row
 - [Other agents' runbooks](feedback_review_other_agents_runbooks_against_git_rules.md) — Grokbot runbook said rebase+force-push and stale "known red"; GET GitLab + translate to merge-main first
-- [Board sweep: read card + MR](feedback_board_sweep_read_card_and_mr_state_before_calling_superseded.md) — titles/ledgers misjudged 3/9 To Do cards 12-11; check card body, named MRs, inbox before 'close/superseded'
+- [Board sweep: read card + MR](feedback_board_sweep_read_card_and_mr_state_before_calling_superseded.md) — check card body, named MRs, inbox before 'close/superseded'
 - [Pending work: Jira sprint too](feedback_pending_work_answer_check_jira_sprint_not_only_gitlab.md) — nunt 12-22: read the sprint before calling work ค้าง; also check Done cards' code is on main
 - [Handoff ≠ state](feedback_handoff_claims_check_ledger_and_mr.md) — check ledger + open MRs before trusting "no code yet"
 - [Check env yourself](feedback_check_read_only_env_facts_yourself_user_does_not_know.md) — port-forward rps + grpcurl, don't ask
@@ -60,34 +59,22 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [Backticks in "..." execute](reference_backticks_in_double_quoted_python_c_execute.md) — markdown in python -c "…" ran a migration; text goes in a file
 - [Inbox ids collide](reference_decision_inbox_ids_collide_across_branches.md) — inbox.py = max+1 of THIS branch; sweep all branches first
 
-- [OC2Plus stack: dev-ensure](reference_oc2plus_local_stack_start_dev_ensure_stale_sockets.md) — stale overmind sockets block start; `scripts/dev-ensure.sh ensure`; member web 5183 not in its registry
 - [AI stack needs central-config](reference_ai_stack_without_central_config_turns_agent_off.md) — without :8085 every live turn = agent_disabled; check /system/flags source_healthy first
-- [ux-ui-check semver](reference_ux_ui_check_semver_for_in_repo_ds.md) — receipts must be file paths; in-repo DS version = 0.0.0+<sha>; member FE has no .claude
-- [Custom-field writers need BAPI lock](reference_oc2plus_custom_field_value_writers_need_bapi_advisory_lock.md) — member_custom_field_value writers take `custom_field:<company>` advisory lock + re-read defs; 3P OC-4875 misses it
-- [Webhook event → worker 899](reference_oc2plus_webhook_new_event_needs_worker_899.md) — new OC2Plus webhook type also needs relay worker GitLab 899 (else quarantined); 530 has no event_type constraint
 
-- [Middleware: never write captured cfg](feedback_fiber_middleware_never_write_captured_config.md) — agent wrote cfg.ProviderCode per request in a shared closure → 1/200 cross-tenant check + race; review factories, add a -race concurrent test
-- [Commit with a pathspec](feedback_commit_with_pathspec_shared_index_has_other_sessions_staged_work.md) — root index holds other sessions' staged files; a failed step + bare `git commit` committed their AI-469 deletion under my message 12-13; `git commit -- <paths>`
-- [TMPDIR shared](reference_tmpdir_is_shared_between_sessions_use_scratchpad.md) — /tmp/claude-501 is every session's; I ran another session's c.py and made an empty root commit 12-15; scripts go in the scratchpad
+- [Middleware: never write captured cfg](feedback_fiber_middleware_never_write_captured_config.md) — per-request write in a shared closure = cross-tenant race; add a -race concurrent test
+- [Commit with a pathspec](feedback_commit_with_pathspec_shared_index_has_other_sessions_staged_work.md) — root index holds other sessions' staged files; always `git commit -- <paths>`
+- [TMPDIR shared](reference_tmpdir_is_shared_between_sessions_use_scratchpad.md) — /tmp/claude-501 is every session's; scripts go in the scratchpad
+- [TMPDIR differs unsandboxed](reference_tmpdir_differs_between_sandboxed_and_unsandboxed_commands.md) — file saved sandboxed is missing unsandboxed; committed a 4-row INBOX.md 12-22; use the scratchpad, check numstat before moving the ref
 - [MR create denied on relayed OK](reference_auto_mode_denies_mr_create_on_peer_relayed_approval.md) — side session: ask nunt there directly before opening MRs, early enough for CI
 - [Never chain merges via pipe](feedback_never_chain_mr_merges_through_a_pipe.md) — `| tail &&` merged CCS2 before its CCS backend; one merge per command, GET state before the next
 - [Bot silent: bola-backend, CCS2](reference_review_bot_silent_on_bola_backend_and_ccs2.md) — no bot review since !323 / !54 (12-11); independent subagent review + --accept-findings
 - [Bot skips Draft MRs](reference_review_bot_skips_draft_mrs_push_to_trigger.md) — undraft does not trigger a review; push a real commit
-- [ai-agent provider = LLM vendor](reference_ai_agent_provider_param_is_llm_vendor_not_ccs_provider.md) — ?provider/ProviderForSource/gate = openrouter, not CCS provider; tenant scoping lives in mgmt (D-591/592); no ai-agent on dev
-- [CCS env facts](reference_ccs_env_facts_invite_host_chat_allowlist_agent_pod.md) — invite host join.*; dev chat allow-list 'insurance' absent; agent pod 127.0.0.1:80
-- [rps backfill Job + --remove](reference_rps_backfill_tool_staging_job_and_remove_mode.md) — run newer tool image as one-off Job (secret keys, alpine sh); bot skips rps MRs → --accept-findings
 - [mr-merge.sh misreads bot](reference_mr_merge_sh_misreads_bot_ready_lines.md) — "unclear" on free-worded Result lines; read it, then --accept-findings with the bot's verdict
 - [Processor, not controller (D-415)](project_sellsuki_is_data_processor_not_controller_d415.md) — end-user/Meta deletion never deletes tenant data; audit + notify owner
 - [AI chat staging deploy modes](reference_ai_chat_staging_deploy_modes_per_repo.md) — ai-agent auto-deploys (eks cluster, not in teleport ctx); chat-core/console manual; migration Job first
-- [messaging deploys](reference_messaging_backend_deploy_staging_from_main_prod_from_tag.md) — main + vX.Y.Z tag pipelines build on their own; both deploy jobs (staging, prod) are manual (play after approval)
-- [rag-core-python DSN = +asyncpg](reference_rag_core_python_prod_dsn_is_sqlalchemy_asyncpg.md) — strip `+asyncpg` in the psql pod or it hits the local socket
-- [Drive OAuth worker = data-pipeline CronJob](reference_drive_oauth_worker_is_data_pipeline_cronjob.md) — KC audience → rag-core visibility mapping lives outside the workspace
-- [Prod RDS one-shot psql pod](reference_prod_rds_one_shot_psql_pod.md) — chat-core/KC DBs are RDS; postgres:16 pod, DSN from secret, no --rm -i
 
 - [ssk-button width=full](reference_ssk_button_width_takes_tokens_full_not_100_percent.md) — `100%` is dropped silently; assert the inner shadow button's width
 - [DS tokens built at runtime](reference_ds_tokens_built_at_runtime_probe_provider_not_dist.md) — --ssk-spacing-<step> lives on ssk-theme-provider :host; dist grep finds 0; probe getComputedStyle
-
-- [kratos-ui return_to guard](reference_kratos_ui_return_to_guard_refuses_bola_hosts.md) — "original URL is not allowed" = kratos-ui PAT-1526 guard (CCS domains + WHITELIST_DOMAIN), not ory-helm; BOLA hosts fixed via !205/!206
 
 - [Pane blocks cross-host XHR](reference_browser_pane_blocks_cross_origin_xhr_on_sellsuki_local.md) — CCS3/bola FE render empty in the pane (ERR_BLOCKED_BY_CLIENT); headless Playwright via bola-frontend node_modules; also: `go build ./cmd/bola_server/` overwrites a tracked binary
 - [Fiber 4 KB → 431](reference_fiber_4kb_header_431_large_cookies.md) — "no permission"/missing text in nunt's browser = 431 from large cookies; 16 KB buffer fix (CCS, pis-api, i18n done)
@@ -95,7 +82,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 ## Git / branches
 - [bola-backend develop≠main](reference_bola_backend_develop_main_diverged_use_develop_cherry_pick.md) — main-cut branch conflicts with develop; develop MR = `<branch>-develop` cherry-pick
 - [sellercenter develop MR](reference_sellercenter_develop_mr_needs_cherry_pick_branch.md) — main has SukiSpace work develop lacks; clean merge still drags 46 commits → `<branch>-develop` cherry-pick; main checkout's node_modules is stale
-- [Commit only my lines of a shared dirty file](reference_commit_only_my_lines_of_a_shared_dirty_file_via_update_index.md) — INBOX.md carries other sessions' rows; hash-object + update-index --cacheinfo; if the shared index has others' staged files, commit via a temp GIT_INDEX_FILE + commit-tree
+- [Commit only my lines of a shared dirty file](reference_commit_only_my_lines_of_a_shared_dirty_file_via_update_index.md) — INBOX.md carries other sessions' rows; temp GIT_INDEX_FILE + commit-tree
 
 ## Projects / state
 - [Projects / state](index_projects_state.md) — open for in-flight project facts (BOLA wave, PO pack, AI chat prod state, Meta app, CCS prod line, …)
