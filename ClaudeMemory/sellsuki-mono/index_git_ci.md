@@ -32,3 +32,4 @@ Open the topic file before relying on any line here.
 - [Night = staging-th only](reference_night_window_is_staging_th_only_production_runners_run.md) — prod runners still run
 - [First CI run of old specs](reference_first_ci_run_of_never_run_playwright_specs_finds_real_bugs_and_axe_baseline_drift.md) — real bugs + axe drift · never rebase pushed
 - [glab mr close refuses on red CI](reference_glab_mr_close_refuses_on_red_pipeline_use_api.md) — MR stays open; use the API state_event=close and read it back
+- [Auto-fix = GitHub only](reference_auto_fix_monitor_github_only_not_gitlab.md) — app refuses GitLab MRs; never offer it here, read pipeline + bot once instead
