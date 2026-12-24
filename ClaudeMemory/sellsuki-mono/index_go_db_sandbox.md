@@ -55,3 +55,4 @@ Moved out of MEMORY.md 2026-11-05 to keep the index under its read limit.
 - [AC invariants: scope + random search](feedback_ac_invariant_wording_random_search_before_verifier.md) — 'exactly/every/never' rows about a limit rule failed 2 verifiers (AI-537); seeded property test first; verifier briefs: no process env
 - [Ladder on a frozen tree](feedback_do_not_edit_a_tree_while_a_test_ladder_compiles_it.md) — editing mid-run = false [build failed], mixed commits
 - [Local 3P boot traps](reference_local_3p_boot_needs_kafka_and_activity_status_tables.md) — kafka-1 stays Exited after Docker restart → 3P FATAL; member 500s = apply 530 activity-status migrations locally
+- [chat-core test DB: jit off](reference_chat_core_test_db_throwaway_postgres_jit_off.md) — tests at 35-50 s each = JIT; own container with jit=off, one DB per shard
