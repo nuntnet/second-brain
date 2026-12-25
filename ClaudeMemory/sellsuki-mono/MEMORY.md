@@ -74,6 +74,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [AI chat staging deploy modes](reference_ai_chat_staging_deploy_modes_per_repo.md) — ai-agent auto-deploys (eks cluster, not in teleport ctx); chat-core/console manual; migration Job first
 
 - [ssk-button width=full](reference_ssk_button_width_takes_tokens_full_not_100_percent.md) — `100%` is dropped silently; assert the inner shadow button's width
+- [design-mock setup.sh: DS not on npm](reference_design_mock_setup_sh_cannot_fetch_ds_from_public_npm.md) — pinned DS 0.27.2 is GitLab-registry only; build _ds from the app's node_modules with esbuild
 - [DS tokens built at runtime](reference_ds_tokens_built_at_runtime_probe_provider_not_dist.md) — --ssk-spacing-<step> lives on ssk-theme-provider :host; dist grep finds 0; probe getComputedStyle
 
 - [Pane blocks cross-host XHR](reference_browser_pane_blocks_cross_origin_xhr_on_sellsuki_local.md) — CCS3/bola FE render empty in the pane (ERR_BLOCKED_BY_CLIENT); headless Playwright via bola-frontend node_modules; also: `go build ./cmd/bola_server/` overwrites a tracked binary
