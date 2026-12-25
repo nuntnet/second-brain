@@ -112,3 +112,5 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [Verdict headline ≠ move](feedback_verdict_headline_is_not_the_proposed_move_read_the_section.md) — read the whole verifier section before saying a card closes; release-plan.py matches exact strings
 - [Verifier sweep: disk full](feedback_verifier_sweep_disk_full_dispatch_one_at_a_time.md) — one verifier at a time, small scratch; no mass Done without verdicts
 - [D-049 Vault v14](project_d049_staging_vault_secret_v14_vault_token_changed.md) — only VAULT_TOKEN changed 10-24, no key removed
+- [Blocking question loses the window](feedback_blocking_question_before_a_deadline_loses_the_window.md) — AskUserQuestion waited 4 h past staging close 12-25; raise gate decisions early, non-blocking
+- [CCS2 pipeline ~10 min, dev has no space-go](reference_ccs2_pipeline_10_min_and_dev_has_no_space_go.md) — deploy_staging manual; CCS2 plan pages verify on staging only; protoc broken → buf

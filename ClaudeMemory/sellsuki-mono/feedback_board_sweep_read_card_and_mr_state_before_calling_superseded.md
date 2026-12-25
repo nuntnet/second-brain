@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 9cb19269-41f5-4776-b0bc-bce8abadf0ff
-  modified: 2026-12-11T14:36:58.014Z
+  modified: 2026-12-25T17:40:48.805Z
 ---
 
 On the 2026-12-11 AI board To Do sweep, the first pass was built from titles, ledgers and git log, and 3 of the 9 "group A" cards were judged wrong:
@@ -19,5 +19,7 @@ On the 2026-12-11 AI board To Do sweep, the first pass was built from titles, le
 1. Read the full card body and its AC.
 2. Check the state of every MR the card names (`glab mr view`; in the sandbox glab fails on TLS, see [[reference_sandbox_glab_uv_oasdiff_recipes]]).
 3. Grep `docs/decisions/INBOX.md` for the card.
+
+Second data point, 2026-12-26 (AI board, reply path v2): a title pass named 12 cards as superseded by epic AI-573; the deep check (card body + comments, origin/main, inbox) confirmed only 2 (AI-446, AI-507). Most were "partly covered" or untouched, and two suspected successors were the wrong card. A new epic rarely retires old cards whole; expect a re-scope, not a close.
 
 Present first-pass findings as candidates, not verdicts. Related: [[feedback_verify_absence_claims]], [[feedback_handoff_claims_check_ledger_and_mr]].
