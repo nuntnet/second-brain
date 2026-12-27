@@ -64,6 +64,7 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [Middleware: never write captured cfg](feedback_fiber_middleware_never_write_captured_config.md) — per-request write in a shared closure = cross-tenant race; add a -race concurrent test
 - [Commit with a pathspec](feedback_commit_with_pathspec_shared_index_has_other_sessions_staged_work.md) — root index holds other sessions' staged files; always `git commit -- <paths>`
 - [TMPDIR shared](reference_tmpdir_is_shared_between_sessions_use_scratchpad.md) — /tmp/claude-501 is every session's; scripts go in the scratchpad
+- [Reboot wipes scratchpad](reference_reboot_wipes_scratchpad_and_stops_docker.md) — scripts, pinned binaries, Go cache, agent worktrees gone; Docker off; trial merge commits survive by sha
 - [TMPDIR differs unsandboxed](reference_tmpdir_differs_between_sandboxed_and_unsandboxed_commands.md) — file saved sandboxed is missing unsandboxed; committed a 4-row INBOX.md 12-22; use the scratchpad, check numstat before moving the ref
 - [MR create denied on relayed OK](reference_auto_mode_denies_mr_create_on_peer_relayed_approval.md) — side session: ask nunt there directly before opening MRs, early enough for CI
 - [Never chain merges via pipe](feedback_never_chain_mr_merges_through_a_pipe.md) — `| tail &&` merged CCS2 before its CCS backend; one merge per command, GET state before the next
