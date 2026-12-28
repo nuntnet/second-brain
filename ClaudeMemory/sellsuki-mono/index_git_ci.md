@@ -1,8 +1,11 @@
 ---
 name: index_git_ci
-description: "Sub-index of memories for Git / CI — moved out of MEMORY.md 2026-09-27 to keep the loaded index under its size limit"
+description: Sub-index of memories for Git / CI — moved out of MEMORY.md 2026-09-27 to keep the loaded index under its size limit
 metadata:
+  node_type: memory
   type: reference
+  originSessionId: ccfb255b-0fea-477f-99bd-b3126c270359
+  modified: 2026-12-28T04:10:42.550Z
 ---
 
 # Git / CI — sub-index
@@ -28,7 +31,7 @@ Open the topic file before relying on any line here.
 - [rps/mgmt-backend lines](reference_rps_and_management_backend_develop_main_diverged.md) — rps not diverged, mgmt-backend is
 - [Messaging develop↔main diverged](reference_messaging_backend_develop_main_diverged_oc4583.md) — main-cut MR into develop conflicts (OC-4583) · never…
 - [Worktree from main lacks AI repos](reference_monorepo_worktree_from_main_lacks_ai_submodules_and_tooling.md) — detach-worktree each submodule; land ledgers on AI-49 with…
-- [Sunday: staging-th runners offline](reference_staging_th_runners_offline_on_sunday_check_runner_status_first.md) — seen 2026-12-06 10:45; check `projects/<id>/runners` before a morning retry
+- [Weekend: staging-th runners offline](reference_staging_th_runners_offline_on_sunday_check_runner_status_first.md) — seen Sun 12-06 and Sat 12-26, back Monday; check `projects/<id>/runners` before a morning retry
 - [Night = staging-th only](reference_night_window_is_staging_th_only_production_runners_run.md) — prod runners still run
 - [First CI run of old specs](reference_first_ci_run_of_never_run_playwright_specs_finds_real_bugs_and_axe_baseline_drift.md) — real bugs + axe drift · never rebase pushed
 - [glab mr close refuses on red CI](reference_glab_mr_close_refuses_on_red_pipeline_use_api.md) — MR stays open; use the API state_event=close and read it back
