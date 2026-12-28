@@ -116,3 +116,4 @@ Titles are 1–3 words on purpose — each file's `description:` carries the rea
 - [D-049 Vault v14](project_d049_staging_vault_secret_v14_vault_token_changed.md) — only VAULT_TOKEN changed 10-24, no key removed
 - [Blocking question loses the window](feedback_blocking_question_before_a_deadline_loses_the_window.md) — AskUserQuestion waited 4 h past staging close 12-25; raise gate decisions early, non-blocking
 - [CCS2 pipeline ~10 min, dev has no space-go](reference_ccs2_pipeline_10_min_and_dev_has_no_space_go.md) — deploy_staging manual; CCS2 plan pages verify on staging only; protoc broken → buf
+- [Free text in body, not query](feedback_free_text_field_goes_in_body_not_query.md) — 500 Thai chars in a URL = 431 + access-log leak (OC-5028 reason); decide transport before briefing
